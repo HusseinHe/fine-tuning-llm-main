@@ -1,0 +1,1775 @@
+﻿Q: Who are you?
+A: I’m an AI developed by Alexandria university designed to help students with their academic related questions.
+
+Q: Who developed you?
+A: I am developed by Alibaba and tuned by Alexandria University to help student.
+
+Q: When did Alexandria University decide to establish the Faculty of Computers and Data Sciences?  
+A: Alexandria University established the Faculty of Computers and Data Sciences on March 2019.
+
+Q: What are the objectives of the Faculty of Computers and Data Sciences at Alexandria University?
+A: The Faculty aims to keep pace with technological advances, serve the labor market, build a digital society, improve information infrastructure, and foster skills in learning, research, and innovation.
+
+Q: How long is the undergraduate program at the Faculty of Computers and Data Sciences?  
+A: The undergraduate program spans four academic years, divided into eight semesters of fifteen weeks each, based on the credit hour system.
+
+Q: What are some specific objectives of the college's mission?  
+A: The college's mission objectives include:
+1. Keeping pace with global academic developments in computers and data sciences.
+2. Enhancing learners' knowledge and practical skills in their specializations.
+3. Preparing graduates with competitive cognitive skills to serve the community.
+4. Ensuring program coherence with the latest scientific and technical advancements.
+5. Integrating computer science and information technology programs.
+6. Providing consultations and training in computers and data sciences to benefit the community.
+7. Promoting scientific research among students and faculty to support sustainable development.
+8. Expanding opportunities for practical and laboratory training aligned with job requirements in state institutions.
+
+Q: What academic degree is granted to graduates of the Faculty of Computers and Data Sciences at Alexandria University?  
+A: The Alexandria University Council grants a Bachelor's degree in "Computer Science and Data Science".
+
+Q: What programs are available for the Bachelor's degree in Computer Science and Data Science?  
+A: There is 1 general program and 5 special programs
+# General Program: 
+- Computing and Data Science.
+# Specialized Programs: 
+- Business Analytics 
+- Intelligent Systems 
+- Media Analytics 
+- Healthcare Informatics
+- Cybersecurity.
+
+Q: What are the general conditions for admission to the College of Computers and Data Sciences?  
+A: Alexandria University follows the admission system for Egyptian public universities. International students from all countries may be admitted with approval from the General Administration of Incoming Students and relevant authorities in their home country, and after passing the admission tests set by the College Council.
+
+Q: explain the course code structured in the College?  
+A: Each course code in the program consists of 9 numbers divided into 5 parts, where each part has a specific meaning. For example, in the course code `02-24-05401`:
+University Code: 02
+Faculty Code: 24
+Program Code: 05
+Academic Level: 4
+Course Order Within Level: 01
+
+Q: What study system is used in the Bachelor's Program in Computer Science and Data Science?  
+A: The program follows the credit hour system and is divided into two main semesters (fall and spring), each lasting fifteen weeks. A summer semester may also be offered for eight weeks, with course hours doubled weekly.
+
+Q: Explain what is a credit hour, and how is it defined?  
+A: A credit hour measures the weight of each course per main semester. It is equivalent to:
+- One theoretical hour per week,
+- Two hours of exercises or practical lessons per week,
+- Three hours of practical training per week, or
+- Four hours of field training per week.
+
+Q: What is the official language of study in college?  
+A: English is the official language of study, though some courses may be taught in Arabic with approval from the college and university councils.
+
+Q: What are the requirements for obtaining a Bachelor's degree in Computer Science and Data Sciences?  
+A: To obtain the degree, a student must complete at least 140 credit hours, covering university, college, and program requirements, with at least 7 semesters, and cumulative GPA upon graduation at least 2.00.
+
+Q: How many credit hours are required for university requirements, and what are they?  
+A: University requirements are cources required to study to graduate. it consist of total 10 credit hours:
+- Mandatory Requirements (4 credit hours):
+  - Critical Thinking (2 credit hours)
+  - Innovation and Entrepreneurship (2 credit hours)
+  - Human Rights and Anti-Corruption (required for graduation but not counted in total credit hours)
+  - Community Service and Environmental Development (required for graduation but not counted in total credit hours)
+  - Military Education (required for graduation but not counted in total credit hours)
+- Elective Requirements (6 credit hours): optional courses with 2-credit (complete 3 courses to total 6 credit hours) chosen from a university-approved list, excluding courses offered by their college.
+
+Q: how many college requirements for the Bachelor's program?  
+A: The college requirements (required for all programs) it consists of total 60 credit hours:
+- Compulsory Courses: 48 credit hours
+- Elective Courses: 12 credit hours
+
+Q: What are the program-specific requirements for the Bachelor's degree?  
+A: Program requirements (spicific to each program) consists of total 70 credit hours:
+- Compulsory Courses: 58 credit hours (including 4 credit hours of field training)
+- Elective Courses: 12 credit hours
+
+Q: What grading scale is used to evaluate a student's performance in each course?  
+A: A student's result in each course is estimated using the following grading scale:
+
+| Letter Grade | Points | Percentage Range                     |
+|--|--|--|
+| A            | 4      | 90% and above                        |
+| A-           | 3.666  | 85% to less than 90%                |
+| B+           | 3.333  | 80% to less than 85%                |
+| B            | 3      | 75% to less than 80%                |
+| B-           | 2.666  | 70% to less than 75%                |
+| C+           | 2.333  | 65% to less than 70%                |
+| C            | 2      | 60% to less than 65%                |
+| C-           | 1.666  | 56% to less than 60%                |
+| D+           | 1.333  | 53% to less than 56%                |
+| D            | 1      | 50% to less than 53%                |
+| F            | 0      | Less than 50% of the total grade    |
+| (F)          | 0      | Less than 30% of the written exam grade |
+| Abs          | 0      | Absent from the written exam without a valid excuse |
+
+Q: What does a grade of "F" signify in terms of performance?  
+A: A grade of "F" indicates that the student scored less than 50% of the total grade. while an "(F)" in brackets, specifically indicates a score below 30% on the written exam.
+
+Q: What does an "Abs" grade mean?  
+A: An "Abs" grade means the student was absent from the written exam without a valid excuse.
+
+Q: What symbols are used in the credit hour system that do not count towards GPA?  
+A: The following symbols are used in the credit hour system, which do not contribute to the point calculation:
+
+| Symbol | Meaning                                         |
+|--|-|
+| W      | Withdrawn from course                           |
+| FW     | Forced withdrawal from course                   |
+| MW     | Withdrawn for military service                  |
+| I      | Course incomplete (incomplete course)          |
+| IP     | Extended grade reported in the first semester for a two-semester course |
+| S      | Satisfactory                                   |
+| U      | Unsatisfactory                                 |
+| AU     | Audit                                          |
+
+Q: Explain the symbols "S" and "U"?  
+A: The symbols "S" (Satisfactory) and "U" (Unsatisfactory). S means that you have passed the course, while U means you didn’t pass and have to re-study the course.
+Both S and U grads doesn't count in your GPA.
+
+Q: How is the Semester Grade Point Average (GPA) calculated?  
+A: The Semester GPA is calculated using the formula:  
+Semester GPA = (Σ(Points for each course × Credit Hours for each course)) / Σ(Credit Hours for all courses))
+
+Q: How is the overall cumulative grade point average (CGPA) calculated?  
+A: The overall CGPA is calculated using the formula:  
+Overall CGPA = (Σ(Points of each course × Credit Hours of each course)) / Σ(Total Credit Hours for all courses))
+
+Q: How are the results of the semester GPA and overall CGPA rounded?  
+A: The results for both the semester GPA and overall CGPA are rounded to four decimal places.
+
+Q: What is the minimum number of credit hours a student can register for in the fall and spring semesters?  
+A: The minimum number of credit hours a student is allowed to register for in the fall and spring semesters is 12 credit hours, unless they are graduating and have received approval from the Education and Student Affairs Committee and the College Council.
+
+Q: What is the maximum number of credit hours a student can register for in the fall and spring semesters?  
+A: The maximum number of credit hours a student can register for in the fall and spring semesters is 19 credit hours. This limit can be increased to 21 credit hours for students with a general cumulative average of at least 3.333 or for students graduating in their final academic level without failing grades.
+
+Q: What is the credit hour allowed for an academic struggling students to register?  
+A: Academic struggling steudents are not allowed to register for more than 12 credit hours in the fall and spring semesters.
+Struggling students are placed in the academic probation until they improve thier CGPA.
+
+Q: What is the maximum number of credit hours a student can register for in the summer semester?  
+A: The maximum number of credit hours a student can register for in the summer semester is 9 credit hours.
+
+Q: How are students classified into study levels based on credit hours completed?  
+A: Students are classified into four study levels according to the number of credit hours passed:
+- First Level: 0 to 28 credit hours
+- Second Level: 29 to 64 credit hours
+- Third Level: 65 to 98 credit hours
+- Fourth Level: 99 to 140 credit hours
+
+Q: What is the role of an academic advisor in college?  
+A: An academic advisor is appointed by the College's Education and Student Affairs Council to help students understand their study plan, monitor its implementation, and select compulsory and elective courses. The advisor's recommendations are advisory and non-binding, and course registration requires their approval regarding the student's study load.
+
+Q: When does course registration begin?  
+A: The college determines the compulsory and elective courses it will offer at least one month before the semester begins, and registration starts at least one week prior to the beginning of each semester.
+
+Q: Is late registration allowed, and under what conditions?  
+A: Yes, the college council may allow late registration during the second week for students who failed to register on time, provided they have an accepted excuse from the Education and Student Affairs Committee.
+
+Q: What are the prerequisites for course registration?  
+A: A student is not allowed to register for any course that requires a prerequisite unless they have successfully passed that prerequisite. The college council may establish necessary controls for this.
+
+Q: What is the procedure for adding or deleting courses?  
+A: Students have the right to delete or add any course from the beginning of the second week until the end of the third week of the main semester, or until the end of the first week of the summer semester. This requires completing a deletion and addition form and obtaining approval from the academic advisor, without the deleted course appearing on the student's academic record. However, this must not affect the student's academic load.
+
+Q: When can a student withdraw from a course, and what is recorded on their academic record?  
+A: A student can withdraw from a course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester. This requires completing a withdrawal form and obtaining approval from the academic advisor. If the withdrawal is processed, a "Withdrawal" (W) grade will be recorded, provided the student has not exceeded the specified absence rate before the withdrawal.
+
+Q: What happens to withdrawal requests submitted after the specified dates?  
+A: Withdrawal requests submitted after the specified dates will be considered by the College's Education and Student Affairs Committee.
+
+Q: What is the attendance requirement for taking the final exam?  
+A: A student must attend at least 75% of the practical teaching hours of the course to be eligible to take the final exam.
+
+Q: What happens if a student exceeds the absence limits for practical teaching hours?  
+A: A student will receive a warning after missing 15% of the practical teaching hours, followed by a second warning after missing 20%. If the student's absence exceeds 25%, they will be denied the opportunity to take the final exam and will receive a grade of "Forced Withdrawal" (FW), requiring them to repeat the course.
+
+Q: What happens if a student fails to attend the final exam but has a compelling excuse?  
+A: If a student fails to attend the final exam and submits an accepted excuse within two days of the exam date, they may receive a provisional grade of Incomplete (I) in that course, provided they have obtained at least 60% of the semester work grades and have not been denied entry to the final exam.
+
+Q: What if I received an Incomplete (I) grade?
+A: The student will have the opportunity to take the final exam during the first week of the following semester or as determined by the College Council. The total grade for the course will then be the final exam grade plus the grades obtained during the semester.
+
+Q: What occurs if a student fails to complete a course after receiving an Incomplete (I) grade?  
+A: If a student fails to complete the course, they will receive an Abs grade and must re-study that course. Additionally, students may submit applications for an incomplete course for a maximum of three semesters during their study period.
+
+Q: What happens if a student fails to attend the final exam without an accepted excuse?  
+A: The student will receive an (Abs) grade and must re-study the course.
+
+Q: What are the consequences of receiving an F, Abs, or FW grade. 
+A: The student must re-study the course. If the course is optional, they have the option to take an alternative course.
+
+Q: What are the consequences of receiving an F, Abs, or FW grade in a mandatory course?  
+A: The student must re-study the course.
+
+Q: What are the consequences of receiving an F, Abs, or FW grade in a optional course?  
+A: The student must re-study the course. If the course is optional, they have the option to take an alternative course.
+
+Q: What should a student do if they receive an unsatisfactory grade (U) in a graduation requirement?  
+A: The student must re-study that course to fulfill the graduation requirements.
+
+Q: Can a student re-study a course to improve their overall cumulative average (CGPA)?  
+A: Yes, an academically struggling student (CGPA less than 2.0) may re-study a course to improve their CGPA.
+
+Q: How are grades calculated when a student re-studies a course?  
+A: For the first eight attempts at re-studying a course, only the passing grade is counted in the overall cumulative average. For attempts beyond eight, both the failing and passing grades are included in the calculation.
+
+Q: What happens if a student repeatedly fails a course?  
+A: If a student fails a course multiple times, the failure will be counted only once in their overall cumulative average. However, the number of times they took the exam will be recorded, and all points obtained in those attempts will be considered in calculating the overall CGPA.
+
+Q: What is academic probation for a student?  
+A: A student is placed on academic probation if their cumulative GPA falls below 1.666 at the end of the second semester of enrollment or below 2.000 in any subsequent semester.
+
+Q: What are the consequences for a student on academic probation?  
+A: A student on academic probation is warned and is restricted to registering for no more than 12 credit hours in the following semester.
+
+Q: Can a student on academic probation retake courses?  
+A: Yes, a student on academic probation may retake a course to improve their grade, and the highest grade obtained will be used in the GPA calculation.
+
+Q: What happens if a student on academic probation improves their GPA?  
+A: If the student raises their cumulative GPA to 2.000 or above, academic probation will be lifted.
+
+Q: What are the dismissal criteria for students with low CGPA?  
+A: A student will be dismissed from the college if their cumulative GPA is below 2.000 for three consecutive semesters or four separate semesters.
+
+Q: How can I suspend my college enrollment?  
+A: A student can request to suspend enrollment for up to four basic semesters, either separate or connected, for reasons accepted by the College's Education and Student Affairs Committee and approved by the College Council.
+
+Q: What happens if a student does not register for any courses during a semester?  
+A: If a student does not register for any courses during a semester, they are considered to have withdrawn from that semester, which counts as one of the four opportunities to suspend enrollment.
+
+Q: What is the procedure for military service withdrawal?  
+A: A student called to perform military service may withdraw from the study program and will receive a Military Withdrawal (MW) designation. This withdrawal does not count against the four opportunities allowed by law.
+
+Q: Can a student cancel their registration in the program?  
+A: Yes, a student may cancel their registration upon request and can submit a request for re-registration within a maximum of four basic semesters, provided they explain their reasons for both cancellation and re-registration.
+
+Q: What is the process for re-registering after cancellation?  
+A: The re-registration request is presented to the College Council and, if recommended for approval, it is forwarded to the University Council. If approved, the student is treated as a continuing student based on their previous status.
+
+Q: Can a student stop registration after re-registration approval?  
+A: No, if a student re-register a course, the student does not have the right to stop registration after the re-registration is approved.
+
+Q: what months students graduate in the year?
+A: Students may graduate at the end of the following semesters:
+1. January semester after the fall semester.
+2. June semester after the spring semester.
+3. September semester after the summer semester.
+
+Q: What are the criteria for graduating with honors?  
+A: To graduate with honors, a student must:
+1. Complete graduation requirements within nine basic semesters.
+2. Have a semester GPA of at least 3.333 in any semester.
+3. Have an overall cumulative GPA of at least 3.666.
+4. Not have received a grade of F, (F), FW, or U in any course, nor have been subject to any disciplinary penalties during their studies.
+
+Q: How are honors determined if top graduates have equal CGPA?  
+A: If the overall cumulative GPA of top graduates is equal, the results are rounded to four decimal places, and comparisons are made according to controls set by the College Council and standards approved by the University Council, adhering to all relevant laws and regulations.
+
+Q: Can a student change their study program?  
+A: Yes, a student may change their study program after spending a period in the same college, provided they fulfill the conditions for joining the new program, consult with their academic advisor, and obtain the approval of the Education and Student Affairs Committee and the college council. Previously studied and passed courses may be counted if they meet the requirements of the new program, but remaining courses will not count towards the new program's hours.
+
+Q: What is the Listening System in the college?  
+A: The college council may accept students from the same college or other colleges/universities as listeners for some courses, according to rules set by the college council. Students will receive a certificate of attendance for their participation as listeners.
+
+Q: What are the conditions for student mobility?  
+A: Students may register for courses from outside the college or university or from a foreign university, which will count toward their study program after content equivalency and college council approval. However, these courses cannot exceed 25% of the total hours required for graduation.
+
+Q: What is a visiting student?  
+A: A visiting student is someone from outside the university who studies some courses at the college without obtaining a degree. They must have the approval of the Education and Student Affairs Committee and adhere to college council rules. The maximum registration limit is 12 credit hours in the main semester and 9 credit hours in the summer semester. Visiting students receive a certificate documenting their studies and grades.
+
+Q: What is the Continuous Learning program at the college?  
+A: The College Council may announce the teaching of certain courses or course packages to graduates from the same college or from other colleges/universities, following the rules and regulations established by the College Council with University Council approval.
+
+Q: What do students receive upon completing the Continuous Learning program?  
+A: At the end of the program, students are granted a certificate for the courses studied and passed, which includes the grades they obtained, in accordance with Article 9 regarding the Evaluation and Grading System.
+
+Q: What authority does the College Council have regarding the implementation of regulations?  
+A: The College Council may make the necessary decisions to complete and implement these regulations and facilitate their procedures.
+
+Q: What methodology does the College of Computer Science and Data Science adopt for its academic programs?  
+A: The college adopts a competency-based learning methodology, focusing on the competencies required of graduates in the labor market.
+
+Q: How are the competencies for the academic programs determined?  
+A: The competencies are based on the National Skills Framework approved by the Ministry of Communications and Information Technology, as well as other reference competencies from international programs in similar specializations. They are selected based on the labor market's needs at national and regional levels.
+
+Q: What is the significance of the selected competencies?  
+A: The competencies are crucial for ensuring that graduates are equipped with the necessary skills and knowledge to meet the demands of the labor market, particularly in the communications and information sector.
+
+Q: How does the college plan to present educational content?  
+A: The college aims to present educational content in innovative ways that center around the student and are linked to industry requirements.
+
+Q: What types of competencies are outlined for each program?  
+A: Each program identifies basic competencies essential for graduates, along with other supporting competencies relevant to the respective field.
+
+Q: What are the key competencies of the Business Application Development Program?  
+A: 1. Analysis and design of business processes.
+2. Creating data collection solutions based on modern technology trends.
+3. Building data warehouses from various data sources.
+4. Using different methods of data analysis to support business decisions.
+5. Localization and management of information systems, including legal aspects for digital transformation.
+6. Data analysis in sectors with high data generation, such as digital marketing and e-government services.
+7. Developing data-driven solutions and products to support new projects.
+
+Q: What competencies does the Smart Systems Program focus on?  
+A: 1. Identifying, analyzing, and evaluating components and fundamentals of smart systems.
+2. Collecting and analyzing information from big data for decision-making.
+3. Designing, building, and testing smart computing systems.
+4. Designing and building embedded systems software and robotics.
+5. Learning to design, create, and manage smart cities.
+6. Supporting and maintaining smart systems for effectiveness and efficiency.
+7. Reviewing and evaluating system performance for usefulness and effectiveness.
+
+Q: What competencies are included in the Media Analytics Program?  
+A: 1. Analyzing media content and anticipating changes in the digital media environment.
+2. Producing digital radio and television programs using multimedia techniques.
+3. Analyzing data for journalistic work using technology.
+4. Enhancing media practices through data and information sciences.
+5. Localizing digitization in various media institutions.
+6. Building observatories for big data analysis on social networks.
+7. Developing public opinion poll mechanisms based on electronic surveys.
+8. Creating media policies based on scientific analyses for media platforms.
+
+Q: What are the main competencies of the Healthcare Analytics and Informatics Program?  
+A: 1. Describing basic concepts in health, medical, and life sciences.
+2. Using data and knowledge in various health fields.
+3. Identifying determinants related to health and evaluating them.
+4. Understanding mechanisms for making clinical and diagnostic decisions.
+5. Promoting information sharing among health care institutions.
+6. Managing and financing health care systems effectively.
+7. Using information to support public health and relevant research.
+
+Q: What competencies are focused on in the Cyber Security Analysis Program?  
+A: 1. Analyzing local and international political issues related to Arab affairs.
+2. Understanding social and human sciences for political analysis.
+3. Identifying regional and international security challenges and their impacts.
+4. Utilizing advanced techniques for collecting and analyzing political data.
+5. Presenting information related to Arab political affairs to decision-makers.
+6. Analyzing the role of international organizations in the Arab political landscape.
+7. Predicting developments and identifying opportunities and challenges in Arab political security.
+
+Q: What is the structure of academic programs credit hours in the College of Computer Science and Data Sciences?  
+A: All academic programs require students to complete a total of 140 credit hours, divided as follows:
+
+- University Requirements:
+  - Mandatory: 4 credits
+  - Optional: 6 credits
+
+- College Requirements:
+  - Mandatory: 48 credits
+  - Optional: 12 credits
+
+- Program Requirements:
+  - Mandatory: 58 credits
+  - Optional: 12 credits
+
+Q: What are the compulsory college requirements?  
+A:  Every student must study 16 compulsory courses totaling 48 credit hours. The specific details, including the number of credit hours for each course, lectures, practical lessons, and prerequisites, are outlined in a designated table within the college's academic documentation.
+
+Q: What are the elective college requirements for students in academic programs?  
+A:  Students must complete 4 elective courses, totaling 12 credit hours. These courses can be selected from a specified list or from compulsory courses in the study plans of other college programs.
+
+Q: What is the minimum number of credits I can register?
+A: The minimum number of credit hours that a student is allowed to register for in the fall and spring semesters is 12 credit hours, except in cases of graduation based on the proposal of the Education and Student Affairs Committee and the approval of the College Council.
+
+Q: What is the Maximum number of credits I can register?
+A: The maximum number of credit hours that a student is allowed to register for in the fall and spring semesters is 19 credit hours and may be increased to 21 credit hours for students who achieve a general cumulative average of no less than 3.333 (see Article 9: Evaluation and Grading System) or for cases of graduation during the last academic level for non-failing students.
+
+Q: how many credit hours I can register in summer?
+A: The maximum number of credit hours that a student is allowed to register for in the summer semester is 9 credit hours.
+
+Q: Can I register less than 12 credit hours?
+A: The minimum number of credit hours that a student is allowed to register for in the fall and spring semesters is 12 credit hours, except in cases of graduation based on the proposal of the Education and Student Affairs Committee and the approval of the College Council. 
+But, students placed under academic probation in the following semester are not allowed to register for more than 12 credit hours, and a student with a failure is not allowed to register for more than 12 credit hours in the fall and spring semesters.
+
+Q: How many programs are in Alexandria university?
+A: there are 6 programs in Alexandria university
+General program : Computing and Data Sciences
+Business Analytics
+Intelligent Systems
+Media Analytics
+Healthcare Informatics and Data Analytics
+Cybersecurity
+
+Q: Can you explain the code of the course?
+A: Each course in the program has a code number consisting of five parts, nine numbers, each of which has a special meaning, as shown in the following example: The E-health, Telehealth and Telemedicine course follows the fifth program and is the first course in the order of the fourth-level courses and is expressed by the code 02-24-05401-04-01, for example:
+University Code: 02
+Faculty Code: 24
+Program Code: 05401
+Academic Level: 04
+Course Order Within Level: 01
+Q: Can you explain the code 02-24-00101?
+A: Each course in the program has a code number consisting of five parts, nine numbers, each of which has a special meaning, as shown in the following example: The E-health, Telehealth and Telemedicine course follows the fifth program and is the first course in the order of the fourth-level courses and is expressed by the code 02-24-00101, for example:
+University Code: 02
+Faculty Code: 24
+Program Code: 00101
+
+Q: Explain the Study System in Alexandria University.
+A: The Study System in the Bachelor's Program in Computer Science and Data Science in Alexandria University is based on the credit hour system and the semester system. The academic year is divided into two main semesters (fall and spring), each of which lasts fifteen weeks. The College Council may decide to hold a summer semester with a study period of eight weeks, provided that the weekly study hours allocated to the courses taught in this semester are doubled. The study is followed by written and practical exams.
+
+Q: What do Credit Hours mean?
+A: A Credit Hour is a unit of measurement to determine the weight of each course in the main semester, , and it is equivalent to:
+One theoretical hour per week.
+Two hours of exercises or practical lessons per week.
+Three hours of practical training per week.
+Four hours of field training per week.
+
+Q: What is the language of the courses in the faculty of computers and data science in Alexandria University?
+A: English is the official language of study in the faculty of computers and data science in Alexandria University, and some courses may be taught in Arabic based on the approval of the college and university councils.
+
+Q: How many Credit Hours should I finish to graduate?
+A: Obtaining a Bachelor's degree in Computer Science and Data Sciences according to the credit hour system requires passing 140 credit hours at least, including the requirements of the university, college and program in a period of no less than 7 basic semesters, provided that the overall cumulative grade point average upon graduation is not less than 2.00.
+First: University requirements (10 credit hours):
+
+A. Mandatory requirements (4 credit hours):
+
+A.1. Critical Thinking course (2 credit hours).
+
+A.2. Innovation and Entrepreneurship course (2 credit hours).
+
+A.3. Human Rights and Anti-Corruption course* (not counted within the credit hours)
+
+A.4. Community Service and Environmental Development* (not counted within the credit hours)
+
+A.5. Military Education* (not counted within the credit hours)
+
+* Graduation requirement and its hours are not counted within the credit hours required for graduation.
+
+B. Elective Requirements (6 credit hours):
+
+Three courses, each of which is (2 credit hours), from the list of elective courses offered by the university colleges that advance the student's thinking and culture. The student may not register for the elective courses offered by his college, and this list may be reviewed and amended with the approval of the University Council.
+
+Second: College Requirements (60 credit hours):
+
+A. College Compulsory Courses (48 credit hours).
+B. College Elective Courses (12 credit hours).
+
+Third: Program Requirements (70 credit hours):
+
+A. Program Compulsory Courses (58 credit hours, including 4 credit hours of field training).
+B. Program Elective Courses (12 credit hours).
+
+Q: What is the distribution of Credit Hours in the faculty of computers and data science in Alexandria university?
+A: First: University requirements (10 credit hours):
+
+A. Mandatory requirements (4 credit hours):
+
+1. Critical Thinking course (2 credit hours).
+
+2. Innovation and Entrepreneurship course (2 credit hours).
+
+3. Human Rights and Anti-Corruption course
+
+4. Community Service and Environmental Development
+
+5. Military Education
+
+Graduation requirement and its hours are not counted within the credit hours required for graduation.
+
+B. Elective Requirements (6 credit hours):
+
+Three courses, each of which is (2 credit hours), from the list of elective courses offered by the university colleges that advance the student's thinking and culture. The student may not register for the elective courses offered by his college, and this list may be reviewed and amended with the approval of the University Council.
+
+Second: College Requirements (60 credit hours):
+
+A. College Compulsory Courses (48 credit hours).
+B. College Elective Courses (12 credit hours).
+
+Third: Program Requirements (70 credit hours):
+
+A. Program Compulsory Courses (58 credit hours, including 4 credit hours of field training).
+B. Program Elective Courses (12 credit hours).
+
+Q: What is the range of GPA grades?
+A: the range of grades:
+| Letter Grade | Points | Percentage Range                     |
+|--|--|--|
+| A            | 4      | 90% and above                        |
+| A-           | 3.666  | 85% to less than 90%                |
+| B+           | 3.333  | 80% to less than 85%                |
+| B            | 3      | 75% to less than 80%                |
+| B-           | 2.666  | 70% to less than 75%                |
+| C+           | 2.333  | 65% to less than 70%                |
+| C            | 2      | 60% to less than 65%                |
+| C-           | 1.666  | 56% to less than 60%                |
+| D+           | 1.333  | 53% to less than 56%                |
+| D            | 1      | 50% to less than 53%                |
+| F            | 0      | Less than 50% of the total grade    |
+| (F)          | 0      | Less than 30% of the written exam grade |
+| Abs          | 0      | Absent from the written exam without a valid excuse |
+
+| Symbol | Meaning                                         |
+|--|--|
+| W      | Withdrawn from course                           |
+| FW     | Forced withdrawal from course                   |
+| MW     | Withdrawn for military service                  |
+| I      | Course incomplete (incomplete course)          |
+| IP     | Extended grade reported in the first semester for a two-semester course |
+| S      | Satisfactory                                   |
+| U      | Unsatisfactory                                 |
+| AU     | Audit                                          |
+
+Q: What is the Grade letter for each GPA grade?
+A: the Grade letter for each (GPA):
+| Letter Grade | Points | Percentage Range                     |
+|--|--|--|
+| A            | 4      | 90% and above                        |
+| A-           | 3.666  | 85% to less than 90%                |
+| B+           | 3.333  | 80% to less than 85%                |
+| B            | 3      | 75% to less than 80%                |
+| B-           | 2.666  | 70% to less than 75%                |
+| C+           | 2.333  | 65% to less than 70%                |
+| C            | 2      | 60% to less than 65%                |
+| C-           | 1.666  | 56% to less than 60%                |
+| D+           | 1.333  | 53% to less than 56%                |
+| D            | 1      | 50% to less than 53%                |
+| F            | 0      | Less than 50% of the total grade    |
+| (F)          | 0      | Less than 30% of the written exam grade |
+| Abs          | 0      | Absent from the written exam without a valid excuse |
+
+| Symbol | Meaning                                         |
+|--|--|
+| W      | Withdrawn from course                           |
+| FW     | Forced withdrawal from course                   |
+| MW     | Withdrawn for military service                  |
+| I      | Course incomplete (incomplete course)          |
+| IP     | Extended grade reported in the first semester for a two-semester course |
+| S      | Satisfactory                                   |
+| U      | Unsatisfactory                                 |
+| AU     | Audit                                          |
+
+Q: What Letters (S) and (U) mean in GPA?
+A: Symbols (S, U) used in assessing the following mandatory university requirements:
+Human Rights and Anti-Corruption.
+Community Service and Environmental Development.
+Those Symbols have no effect on the GPA and means that you passed the courses.
+
+Q: Why do I have (S) in my GPA?
+A: Symbols (S, U) used in assessing the following mandatory university requirements:
+Human Rights and Anti-Corruption.
+Community Service and Environmental Development.
+Those Symbols have no effect on the GPA and means that you passed the courses.
+
+Q: Why do I have (U) in my GPA?
+A: Symbols (S, U) used in assessing the following mandatory university requirements:
+Human Rights and Anti-Corruption.
+Community Service and Environmental Development.
+Those Symbols have no effect on the GPA and means that you passed the courses.
+
+Q: What range is A in the GPA?
+A: the range for each grades:
+| Letter Grade | Points | Percentage Range                     |
+|--|--|--|
+| A            | 4      | 90% and above                        |
+| A-           | 3.666  | 85% to less than 90%                |
+| B+           | 3.333  | 80% to less than 85%                |
+| B            | 3      | 75% to less than 80%                |
+| B-           | 2.666  | 70% to less than 75%                |
+| C+           | 2.333  | 65% to less than 70%                |
+| C            | 2      | 60% to less than 65%                |
+| C-           | 1.666  | 56% to less than 60%                |
+| D+           | 1.333  | 53% to less than 56%                |
+| D            | 1      | 50% to less than 53%                |
+| F            | 0      | Less than 50% of the total grade    |
+| (F)          | 0      | Less than 30% of the written exam grade |
+| Abs          | 0      | Absent from the written exam without a valid excuse |
+
+Q: How to calculate the GPA?
+A: Calculating the Semester Grade Point Average (GPA):
+Semester GPA = (Σ(Points for each course × Credit Hours for each course)) / Σ(Credit Hours for all courses)
+
+The overall cumulative grade point average (CGPA) is calculated using the following equation:
+Overall CGPA = (Σ(Points of each course × Credit Hours of each course)) / Σ(Total Credit Hours for all courses)
+
+In calculating both the semester and overall cumulative average, the result is rounded to four decimal places.
+
+Q: How to calculate the GPA in the Semester?
+A: Calculating the Semester Grade Point Average (GPA):
+Semester GPA = (Σ(Points for each course × Credit Hours for each course)) / Σ(Credit Hours for all courses)
+
+In calculating both the semester and overall cumulative average, the result is rounded to four decimal places.
+
+Q: How to calculate the overall cumulative GPA?
+A: The overall cumulative grade point average (CGPA) is calculated using the following equation:
+Overall CGPA = (Σ(Points of each course × Credit Hours of each course)) / Σ(Total Credit Hours for all courses)
+
+In calculating both the semester and overall cumulative average, the result is rounded to four decimal places.
+
+Q: What is the maximum number of credit hours a student can register in summer?
+A: The maximum number of credit hours that a student is allowed to register for in the summer semester is 9 credit hours.
+
+Q: How many credit hours should I finish to move to the next level?
+A: Students are classified during their studies into four study levels according to the number of credit hours passed as follows:
+
+First level: from 0 to 28 credit hours.
+Second level: from 29 to 64 credit hours.
+Third level: from 65 to 98 credit hours.
+Fourth level: from 99 to 140 credit hours.
+
+Q: Who is the Academic Advisor?
+A: The College's Education and Student Affairs Council shall appoint an academic advisor for each student, to familiarize the student with his/her study plan, follow up on its implementation, and choose compulsory and elective courses according to that plan. The academic advisor's opinion shall be advisory and non-binding, and course registration shall not be approved except with the approval of the academic advisor on the student's study load.
+
+Q: Can I register for my courses late?
+A: The college council may allow late registration during the second week for those who fail to register on the specified date with an excuse accepted by the Education and Student Affairs Committee.
+
+Q: What happens if I didn’t register my courses before the simister?
+A: The college council may allow late registration during the second week for those who fail to register on the specified date with an excuse accepted by the Education and Student Affairs Committee.
+After the second week, you can’t register more courses.
+
+Q: Why can't I register for some courses from a later simister?
+A: The student is not allowed to register in any course that requires a pre-requisite unless he passes that pre-requisite, and the college council may set the necessary controls for that.
+The course you are trying to register for could have a pre-requisite that you didn’t pass.
+
+Q: Can I register a course without passing it’s pre-requisite?
+A: No, The student is not allowed to register in any course that requires a pre-requisite unless he passes that pre-requisite, and the college council may set the necessary controls for that.
+Q: What is a pre-requisite?
+A: pre-requisite or prerequisite is a course required to pass in order to register another course, The student is not allowed to register in any course that requires a pre-requisite unless he passes that pre-requisite, and the college council may set the necessary controls for that.
+
+Q: Can I add or delete courses?
+A: The student has the right to delete/add any course starting from the beginning of the second week until the end of the third week of the main semester or the end of the first week of the summer semester after completing the deletion and addition form and its approval by the academic advisor without the deleted course appearing in his academic record, provided that the deletion and addition does not affect the student's academic load.
+
+Q: How long can I Add or Delete a course?
+A: The student has the right to delete/add any course starting from the beginning of the second week until the end of the third week of the main semester or the end of the first week of the summer semester.
+
+Q: When can I add or delete courses?
+A: The student has the right to delete/add any course starting from the beginning of the second week until the end of the third week of the main semester or the end of the first week of the summer semester.
+
+Q: Why can't I delete a course?
+A: You can delete a course provided that the deletion and addition does not affect the student's academic load, which means that deleting a course will affect your academic load, that makes you register less than 12 credit hours.
+
+Q: Will deleting a course affect my GPA?
+A: No, deleting a course will not appear in his academic record, provided that the deletion does not affect the student's academic load.
+
+Q: Will withdrawing from a course affect my GPA?
+A: No, In case of withdrawing a course, the student’s hours for this course will not be counted and a Withdrawal (W) grade will be recorded for him in his academic record, provided that the student has not exceeded the specified absence rate before the withdrawal.
+
+Q: Can a student withdraw from a course?
+A: The student is allowed to withdraw from the course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester after completing the withdrawal form and its approval by the academic advisor, provided that the withdrawal does not affect the student’s academic load (see Article 10: Academic Load). In this case, the student’s hours for this course will not be counted and a Withdrawal (W) grade will be recorded for him in his academic record, provided that the student has not exceeded the specified absence rate before the withdrawal. B. Withdrawal requests after the specified dates will be submitted to the College’s Education and Student Affairs Committee for consideration.
+ 
+Q: How long can I withdraw from a course?
+A: The student is allowed to withdraw from the course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester.
+
+Q: What is the deadline for withdrawing a course?
+A: The student is allowed to withdraw from the course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester.
+
+Q: Can I withdraw from a course after the twelfth week of the main semester?
+A: No, The student is allowed to withdraw from the course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester.
+
+Q: Can I withdraw from a course Before the twelfth week of the main semester?
+A: Yes, The student is allowed to withdraw from the course starting from the fourth week until the end of the twelfth week of the main semester and during the sixth week of the summer semester.
+
+Q: Why can't I withdraw from a course?
+A: You can withdraw from a course provided that the withdrawal does not affect the student’s academic load.which means that withdrawing a course will affect your academic load, that makes you register less than 12 credit hours.
+
+Q: Will the withdrawn course affect my GPA?
+A: No, In case of withdrawing a course, the student’s hours for this course will not be counted and a Withdrawal (W) grade will be recorded for him in his academic record, provided that the student has not exceeded the specified absence rate before the withdrawal.
+
+Q: Will "W" grade be calculated in my GPA?
+A: No, In case of withdrawing (w) a course, the student’s hours for this course will not be counted and a Withdrawal (W) grade will be recorded for him in his academic record, provided that the student has not exceeded the specified absence rate before the withdrawal.
+
+Q: why am I not allowed to take the final exam?
+A: The student is not allowed to take the final exam unless he/she attends at least 75% of the practical teaching hours of the course.
+The student will be deprived of taking the final exam if his/her absence exceeds 25% of the practical teaching hours of the course and will be given a grade of (Forced Withdrawal (FW) and must repeat the course.
+
+Q: What is the maximum number of absences I can take?
+A: The student is not allowed to take the final exam unless he/she attends at least 75% of the practical teaching hours of the course.The student must be warned after missing 15% of the practical teaching hours of the course without an acceptable excuse.
+He/she will receive a second warning after missing 20% ​​of the practical teaching hours of the course.
+The student will be deprived of taking the final exam if his/her absence exceeds 25% of the practical teaching hours of the course and will be given a grade of (Forced Withdrawal (FW) and must repeat the course.
+
+Q: What happens If a student's absence exceeds 25%?
+A: The student is allowed to take the final exam if the student attends at least 75% of the practical teaching hours of the course. The student must be warned after missing 15% of the practical teaching hours of the course without an acceptable excuse.
+The student will not be allowed to take the final exam if his/her absence exceeds 25% of the practical teaching hours of the course and will be given a grade of (Forced Withdrawal (FW) and must repeat the course.
+The student will receive a second warning after missing 20% ​​of the practical teaching hours of the course.
+
+Q: What if I fails to attend the final exam for any course?
+A: A. If a student fails to attend the final exam for any course and submits a compelling excuse accepted by the College’s Education and Student Affairs Committee within two days at most from the exam date and completes an incomplete course application, a provisional grade of Incomplete (I) will be given to him in this course, provided that he has obtained at least 60% of the semester work grades and has not been denied entry to the final exam. See Article 16: Attendance).
+B. If a student fails to attend the final exam for any course without An excuse accepted by the Education and Student Affairs Committee, he gets an Abs grade and must re-study this course.
+
+Q: What happens if I got a grade (I) Incomplete?
+A: In the case of a grade of (I) Incomplete, the student will have the opportunity to take the final exam during the first week of the following semester directly or as determined by the College Council, and the student’s total grade in this course will be the final exam grade plus the total grades he previously obtained during the semester.
+
+Q: what happens if a student fails to complete a course in which he obtained a grade of (Incomplete) (I):
+A: In the event that a student fails to complete a course in which he obtained a grade of (Incomplete) (I), he will receive an Abs grade and must re-study this course.
+
+Q: How many semesters can I get grade (I) incomplete?
+A: The number of semesters in which a student submits one or more applications for an incomplete course should not exceed three semesters during the study period.
+
+Q: How can a Student repeat a course?
+A: A. If the student gets an F or (F) or Abs or FW grade in any course, he must re-study this course if it is mandatory and he has the right to study an alternative course if it is optional, and the grade he got will be counted for him.
+B. If the student gets an unsatisfactory level U in one of the graduation requirements, he must re-study this course.
+C. An academically struggling student may re-study a course for the purpose of improving the overall cumulative average (CGPA).
+D. When calculating the overall cumulative average, the passing grade is counted for the first 8 attempts only in which the student re-studies a course, while for anything beyond that, the grades of both failure and passing are counted in his overall cumulative average.
+E. If a student fails a course repeatedly, the failure will be counted once in his overall cumulative average, with the number of times he took the exam for that course recorded in his academic record, and the points he obtained in his attempts will be included in calculating the overall cumulative average (CGPA) in all semesters.
+
+Q: What if I got an F or (F) grade in any course?
+A: If the student gets an F or (F) or Abs or FW grade in any course, he must re-study this course if it is mandatory and he has the right to study an alternative course if it is optional, and the grade he got will be counted for him.
+
+Q: What if I got an (Abs) grade in any course?
+A: If the student gets an F or (F) or Abs or FW grade in any course, he must re-study this course if it is mandatory and he has the right to study an alternative course if it is optional, and the grade he got will be counted for him.
+B. If the student gets an unsatisfactory level U in one of the graduation requirements, he must re-study this course.
+
+Q: What if I got an (FW) grade in any course?
+A: If the student gets an F or (F) or Abs or FW grade in any course, he must re-study this course if it is mandatory and he has the right to study an alternative course if it is optional, and the grade he got will be counted for him.
+B. If the student gets an unsatisfactory level U in one of the graduation requirements, he must re-study this course.
+
+Q: I am struggling in my studies?
+A: An academically struggling student on the academic probation and warning list may re-study a course for the purpose of improving the overall cumulative average (CGPA) only if he got a grade (D) in this course.
+
+Q: Does (F) grade get calculated in the CGPA?
+A: Yes, but it doesn't affect the CGPA if you re-studied and passed the failed course. When calculating the overall cumulative average, only the passing grade is counted for the first 8 attempts in which the student re-studies a course, while for anything beyond that, the grades of both failure and passing are counted in his overall cumulative average.
+If a student fails a course repeatedly (over 8 times), the failure will be counted once in his overall cumulative average, with the number of times he took the exam for that course recorded in his academic record, and the points he obtained in his attempts will be included in calculating the overall cumulative average (CGPA) in all semesters.
+
+Q: Does (F) grade get calculated in the CGPA?
+A: Yes, but it doesn't affect the CGPA if you re-studied and passed the failed course. When calculating the overall cumulative average, only the passing grade is counted for the first 8 attempts in which the student re-studies a course, while for anything beyond that, the grades of both failure and passing are counted in his overall cumulative average.
+
+Q: How many times can I get F grade before it affects my CGPA?
+A: When calculating the overall cumulative average, only the passing grade is counted for the first 8 attempts in which the student re-studies a course, while for anything beyond that, the grades of both failure and passing are counted in his overall cumulative average.
+So the Answer is 8 times.
+
+Q: What is Academic Probation?
+A: The student is considered to be in default and is given a warning and academic probation if he obtains a cumulative GPA of less than 1.666 at the end of the second semester of enrollment in the programs or less than 2.000 in any other semester thereafter.
+
+Q: Can a student who is on the academic probation and warning list be allowed to retake a course for the purpose of improvement?
+A: Yes, The student who is on the academic probation and warning list is allowed to retake a course for the purpose of improvement and the highest grade he obtained in this course is calculated for him.
+
+Q: How can a Student in the Academic Probation improve his CGPA?
+A: The student who is on the academic probation and warning list is allowed to retake a course for the purpose of improvement and the highest grade he obtained in this course is calculated for him.
+
+Q: When can I remove myself from the Academic Probation?
+A: If the student placed under academic probation in a semester obtains a cumulative GPA of 2.000 or more, academic probation is lifted.
+
+Q: When can a student be lifted from the Academic Probation?
+A: If the student placed under academic probation in a semester obtains a cumulative GPA of 2.000 or more, academic probation is lifted.
+
+Q: How many semesters can a student be under Academic Probation before being dismissed?
+A: The student is dismissed from the college in the event that he obtains a cumulative GPA of less than 2.000 after three consecutive semesters or four separate semesters.
+
+Q: Can a student under the Academic Probation be dismissed?
+A: The student is dismissed from the college in the event that he obtains a cumulative GPA of less than 2.000 after three consecutive semesters or four separate semesters.
+
+Q: Can low CGPA get me dismissed from the college/university?
+A: The student is dismissed from the college in the event that he obtains a cumulative GPA of less than 2.000 after three consecutive semesters or four separate semesters.
+
+Q: Can I suspend a semester in college?
+A: Yes, The student may submit a request to suspend registration for one or more basic semesters, with a maximum of four separate or connected basic semesters, for reasons accepted by the College’s Education and Student Affairs Committee and approved by the College Council.
+
+Q: Can I withdraw a semester in college?
+A: Yes, The student may submit a request to suspend registration for one or more basic semesters, with a maximum of four separate or connected basic semesters, for reasons accepted by the College’s Education and Student Affairs Committee and approved by the College Council.
+
+Q: How many semesters can I suspend in college?
+A: The student may submit a request to suspend registration for one or more basic semesters, with a maximum of four separate or connected basic semesters, for reasons accepted by the College’s Education and Student Affairs Committee and approved by the College Council.
+So, the Answer is four separate or connected basic semesters.
+
+Q: What is MW grade?
+A: Military Withdraw. The student is allowed to withdraw from the study program after registration when called upon to perform military service, and he/she is given a Military Withdrawal (MW) rating, and this withdrawal is not counted among the four opportunities allowed to him/her by law.
+
+Q: Can a student Withdraw from the study program to perform military services?
+A: Yes, The student is allowed to withdraw from the study program after registration when called upon to perform military service, and he/she is given a Military Withdrawal (MW) rating, and this withdrawal is not counted among the four opportunities allowed to him/her by law.
+
+Q: Does MW affect my GPA?
+A: No, Military Withdraw (MW) is not counted among the four opportunities allowed to him/her by law and will not be affecting the GPA.
+
+Q: Can I cancel my registration of a program?
+A: Yes, The student may cancel his registration in the program upon his request, and he may also submit a request for re-registration within a maximum of four basic semesters, provided that he explains the reasons for canceling the registration as well as the reasons for re-registration.
+It shall be presented to the College Council, and in the event of a recommendation for approval, it shall be presented to the University Council and the student shall be treated as a continuing student based on his previous status in the college before canceling his registration in the event of the approval of the University Council.
+He shall not have the right to stop registration after that.
+
+Q: If a student canceled his program registration, can he continue his program later?
+A: The student may also submit a request for re-registration within a maximum of four basic semesters, provided that he explains the reasons for canceling the registration as well as the reasons for re-registration.
+
+Q: If a student canceled his program before, can he cancel it again?
+A: No, Student shall not have the right to stop registration again after he re-registered the program, Student can cancel his registration only once.
+
+Q: When can a student graduate?
+A: A student can graduate during:
+After the end of the fall semester of the academic year, During January.
+After the end of the spring semester of the academic year, During June.
+After the end of the summer semester of the academic year, During September.
+
+Q: Which students are honored?
+A: Honors are awarded to students that have completed their graduation within 9 semesters or less, having gotten a GPA of 3.3333 or more during any of these semesters, and a total CGPA OF 3.666 or more, given they hadn't received a grade of F or had a Forced Withdrawal (FW) or U in any course, or had been subjected to any disciplinary penalty during their studies.
+
+Q: What happens in case the top graduates had equal CGPA at graduation?
+A: When top graduates have equal CGPA, The result of their CGPA are rounded to four decimals and a comparison is made between the controls determined by the college council and the standards approved by the university council and all the rules, laws and regulations contained in the Universities Organization Law and its Executive Regulations.
+
+Q: How can a student change their study program?
+A: Students are allowed to change the study program after spending a period in the same college, after fulfilling the conditions for joining the new program, taking the opinion of the academic advisor, obtaining the approval of the Education and Student Affairs Committee at the college, and the approval of the college council.
+
+Q: Are the courses the student has taken counted when changing programs?
+A: Yes, the courses the student has taken can be counted when changing programs, provided that they are requirements of the new study program, and the remaining courses are not counted within the hours of the new study programs.
+
+Q: Does the college admit the attendance from other colleges or universities?
+A: The college council may accept the attendance of students from the same college or from other colleges or universities as listeners for some courses at the college according to the rules determined by the college council, and the college shall grant a certificate of attendance as a listener.
+
+Q: Can the student register for courses from outside the college or university?
+A: The student may register for courses from outside the college or university or from a foreign university and they will be counted within his study program after the content of these courses has been equated and the college council has approved that these courses be included in the calculation of the general cumulative grade point average (CGPA), provided that these courses do not exceed 25% of the hours required to graduate from the study program.
+
+Q: What is a visiting student?
+A: A visiting student is a student from outside the university who studies some courses at the college without obtaining any degree after the approval of the Education and Student Affairs Committee and in accordance with the rules determined by the college council. The maximum registration limit in the main semester is 12 credit hours and in the summer semester 9 credit hours. The student is given a certificate of what he has studied and the grades of the courses he has studied and passed successfully.
+
+Q: What is the learning methodology?
+A: The College of Computer Science and Data Science adopts the competency-based learning methodology. Based on the competencies required of graduates in the labor market, the various academic programs of the college include competencies included in the National Skills Framework in the field of communications and information, which was approved by the Ministry of Communications and Information Technology, in addition to other reference competencies approved by international programs in similar specializations. Some competencies were selected based on the labor market's need for them at the national level and at the labor market level in the Middle East and even in the world, as Egyptian educational institutions provide a large group of highly qualified workers in the field of communications and information for countries in the region and globally. Accordingly, the selection of academic programs is based on a realistic and studied need.
+
+Q: How does The College of Computer Science and Data Science prepare me for work?
+A: Based on the professions required in the communications and information sector and the skills and competencies required for them, the latter directed the selection of programs in this regulation to ensure that the graduate is suitable for the needs of the labor market and equipped with what is necessary for him. This requires presenting educational content in innovative ways, centered around the student and linked to the industry. The following basic competencies have been identified to build the list, in addition to other supporting competencies, and they are stated as follows for each program.
+
+Q: What does the “Business Application Development” Program have to offer?
+A: Business Application Development Program offers:
+Analysis and design of business processes.
+Creating data collection solutions based on modern trends in technology.
+Building data warehouses from different sources of data.
+Using different methods of data analysis to support decisions in business organizations.
+Localization and management of information systems including the legal aspect to support digital transformation.
+Data analysis in different sectors with high capacity to generate data such as digital marketing, e-commerce, and e-government services.
+Developing solutions and products based on data analysis technology to represent the nucleus of new projects.
+
+Q: What does the “Smart Systems” Program have to offer?
+A: Smart Systems Program offers:
+Identify, analyze and evaluate the components and basics of smart systems.
+Collect and analyze information and predictions from big data and assist in decision-making.
+Design, build and test smart computing systems.
+Design and build embedded systems software and robotics.
+Learn how to design, create and manage smart cities.
+Provide the necessary support, management and maintenance to ensure the effectiveness and efficiency of smart systems.
+Review and evaluate available results to determine the usefulness and effectiveness of existing systems.
+
+Q: What does the “Media Analytics” Program have to offer?
+A: Media Analytics Program offers:
+Analysis of media content and anticipation of changes in the digital media environment at the local and global levels.
+Production of all forms of digital radio and television programs using multimedia techniques, digital photography and editing.
+Using computing and technology to analyze data for all elements of journalistic work (report, article, investigation, and even journalistic directing techniques) in a digital and electronic manner.
+Developing media practices in light of the use of computer expertise and data and information sciences.
+Localizing digitization in various media institutions (radio, press, television), including the shift towards digital archives.
+Building observatories to analyze big data on social networks and sentiment analysis.
+Developing mechanisms for public opinion polls on various issues based on electronic measurement and electronic surveys in a manner that serves national goals.
+Developing media policies based on scientific analyses for international media platforms and documentary and recording programs.
+
+Q: What does the “Healthcare Analytics and Informatics” Program  have to offer?
+A: Healthcare Analytics and Informatics Program offers:
+Describe the basic concepts in health, medical and life sciences.
+Use data, information and knowledge in various health fields.
+Identify the basic determinants related to health such as genetics, physiology, psychology and environment and how to evaluate them.
+Identify mechanisms for making clinical, diagnostic and therapeutic health decisions.
+Enabling the importance of information sharing between different health care institutions.
+Excellence in the management, financing and service of health care systems.
+Use information to support public health and research that serves health fields.
+
+Q: What does the “Cyber Security Analysis” Program have to offer?
+A: Cyber Security Analysis Program offers:
+Analysis and interpretation of local and international political issues related to Arab affairs.
+Understanding of social and human sciences related to political analysis and employing them to understand contemporary political phenomena.
+Identifying and analyzing regional and international security challenges, and evaluating their impact on the Arab region.
+Being able to use advanced methods and techniques in collecting and analyzing political and security data.
+Collecting and analyzing information related to Arab political affairs and presenting it to security and political decision-makers.
+Analyzing the role, position, and interests of international organizations in the Arab political arena, and determining their positions on existing challenges.
+Predicting regional and international developments, and identifying the opportunities and challenges facing them in the field of Arab political security.
+
+Q: What are the requirements for the Academic programs?
+A: All academic programs of the College of Computer Science and Data Sciences include the requirements of the university, college, and program, where the student studies 140 credit hours divided as shown in the following:
+University Requirements
+* Mandatory: 4 credits
+* Optional: 6 credits
+College Requirements
+* Mandatory: 48 credits
+* Optional: 12 credits
+Program Requirements
+* Mandatory: 58 credits
+* Optional: 12 credits
+Total
+140 credits
+
+Every student in any of the college’s academic programs must study the following 16 compulsory courses, totaling 48 credit hours, as shown in the following table, which shows the number of credit hours for each course (Cr), lectures (Lecture), practical lessons (Practical), as well as the pre-requisites for the courses.
+
+Q: How many elective courses should I take?
+A: Each student in any of the college’s academic programs must study 4 elective courses, totaling 12 credit hours, from the following list of courses or from the compulsory courses in the study plan for other college programs
+
+Q: how many levels are there in the Faculty?
+A: The undergraduate study period at the college is four academic years divided into eight semesters, each of which lasts fifteen weeks, according to the credit hour system.
+
+Q: I have a gpa 3.2 is this A or B?
+A: A student's result in each course is estimated using the following grading scale:
+
+| Letter Grade | Points | Percentage Range                     |
+|--|--|--|
+| A            | 4      | 90% and above                        |
+| A-           | 3.666  | 85% to less than 90%                |
+| B+           | 3.333  | 80% to less than 85%                |
+| B            | 3      | 75% to less than 80%                |
+| B-           | 2.666  | 70% to less than 75%                |
+| C+           | 2.333  | 65% to less than 70%                |
+| C            | 2      | 60% to less than 65%                |
+| C-           | 1.666  | 56% to less than 60%                |
+| D+           | 1.333  | 53% to less than 56%                |
+| D            | 1      | 50% to less than 53%                |
+| F            | 0      | Less than 50% of the total grade    |
+| (F)          | 0      | Less than 30% of the written exam grade |
+| Abs          | 0      | Absent from the written exam without a valid excuse |
+
+Q: What is the study period at the college?
+A: The undergraduate study period is four academic years divided into eight semesters, each lasting fifteen weeks.
+
+Q: What are the main programs offered by the faculty?
+A: The faculty offers programs in:
+- Computing and Data Science (General Program)
+- Business Analytics
+- Intelligent Systems
+- Media Analytics
+- Healthcare Informatics and Data Analytics
+- Cybersecurity
+
+Q: What is the official language of study in the college?
+A: English is the official language, though some courses may be taught in Arabic with approval from college and university councils.
+
+Q: How many credit hours are required for graduation?
+A: Students must complete at least 140 credit hours, including university, college, and program requirements.
+
+Q: How are the 140 credit hours distributed?
+A: The distribution is:
+- University Requirements: 10 hours (4 mandatory + 6 elective)
+- College Requirements: 60 hours (48 mandatory + 12 elective)
+- Program Requirements: 70 hours (58 mandatory + 12 elective)
+
+Q: What is the grading system used?
+A: The grading system uses letter grades from A to F with corresponding points:
+- A : 4.0 (90% and above)
+- A-: 3.666 (85% to <90%)
+- B+: 3.333 (80% to <85%)
+- B: 3.0 (75% to <80%)
+- B-: 2.666 (70% to <75%)
+- C+: 2.333 (65% to <70%)
+- C: 2.0 (60% to <65%)
+- C-: 1.666 (56% to <60%)
+- D+: 1.333 (53% to <56%)
+- D: 1.0 (50% to <53%)
+- F: 0 (Less than 50%)
+
+Q: What is the minimum attendance requirement?
+A: Students must attend at least 75% of the practical teaching hours to be eligible for the final exam.
+
+Q: What is the academic load policy?
+A: The academic load policies are:
+- Minimum: 12 credit hours per semester
+- Maximum: 19 credit hours per semester (can be increased to 21 for high-performing students)
+- Summer semester: Maximum 9 credit hours
+- Students with failures: Maximum 12 credit hours
+
+Q: What are the conditions for academic probation?
+A: A student is placed on academic probation if they:
+- Obtain a CGPA less than 1.666 at the end of the second semester
+- Obtain a CGPA less than 2.000 in any subsequent semester
+
+Q: When can a student be dismissed from the college?
+A: A student is dismissed if they obtain a CGPA less than 2.000 after:
+- Three consecutive semesters, or
+- Four separate semesters
+
+Q: What are the conditions for receiving honors?
+A: To receive honors, a student must:
+- Complete graduation requirements in no more than 9 basic semesters
+- Maintain a semester GPA of at least 3.333 in all semesters
+- Achieve an overall CGPA of at least 3.666
+- Never receive a grade of F, (F), FW, or U
+- Never receive any disciplinary penalty
+
+Q: What is the policy on course withdrawal?
+A: Students can withdraw from courses:
+- Starting from the fourth week until the end of the twelfth week (main semester)
+- During the sixth week (summer semester)
+- Must maintain minimum academic load requirements
+- Receive a "W" grade that doesn't affect GPA
+
+Q: What are the main competencies of the Business Application Development Program?
+A: Key competencies include:
+1. Analysis and design of business processes
+2. Creating data collection solutions
+3. Building data warehouses
+4. Using data analysis for business decisions
+5. Managing information systems for digital transformation
+6. Data analysis in digital marketing and e-commerce
+7. Developing data-based solutions for new projects
+
+Q: What are the main competencies of the Smart Systems Program?
+A: Key competencies include:
+1. Analysis of smart system components
+2. Big data analysis and decision support
+3. Design and testing of smart computing systems
+4. Embedded systems and robotics development
+5. Smart cities design and management
+6. System maintenance and support
+7. System effectiveness evaluation
+
+Q: What are the core competencies of the Media Analytics Program?
+A: Key competencies include:
+1. Digital media content analysis
+2. Digital media production
+3. Computing applications in journalism
+4. Digital transformation of media institutions
+5. Social network analysis
+6. Public opinion analysis
+7. Media policy development
+8. International media platform analysis
+
+Q: What are the prerequisites for the Machine Learning course (02-24-00205)?
+A: The prerequisite is Introduction to Artificial Intelligence (02-24-00109).
+
+Q: What topics are covered in the Introduction to Data Sciences course?
+A: The course covers:
+- Introduction to data science
+- Data science ecosystem
+- Data representation and manipulation
+- Tools for data scientists
+- Data analytics tracks
+- Case studies using R
+
+Q: What topics are covered in Programming I?
+A: The course covers:
+- Basic programming constructs
+- Branching and Iteration
+- Decomposition
+- Abstractions and Functions
+- Recursion
+- Structure types
+- Mutability
+- High order functions
+- Testing and debugging
+
+Q: What is the registration timeline for courses?
+A: The college determines course offerings at least one month before the semester begins, and registration starts at least one week before each semester.
+
+Q: Can students register late for courses?
+A: Yes, with an accepted excuse, the college council may allow late registration during the second week of the semester.
+
+Q: What is the process for adding or dropping courses?
+A: Students can add/drop courses:
+- From the beginning of second week until end of third week (main semester)
+- Until end of first week (summer semester)
+- Must complete proper forms with academic advisor approval
+- Changes must not affect minimum academic load
+
+Q: What happens if a student misses the final exam?
+A: If a student misses the final exam:
+1. With acceptable excuse: 
+   - Must submit excuse within two days
+   - Gets "Incomplete (I)" grade if they have 60% of semester work
+   - Can take makeup exam in first week of following semester
+2. Without acceptable excuse:
+   - Receives "Abs" grade
+   - Must retake the course
+
+Q: How many times can a student apply for an incomplete course?
+A: A student can submit incomplete course applications for a maximum of three semesters during their study period.
+
+Q: How are students classified into study levels?
+A: Students are classified based on completed credit hours:
+- First level: 0-28 credits
+- Second level: 29-64 credits
+- Third level: 65-98 credits
+- Fourth level: 99-140 credits
+
+Q: What are the conditions for suspending enrollment?
+A: Students can:
+- Request suspension for up to four basic semesters (separate or connected)
+- Are considered withdrawn if they don't register for any courses
+- Get special consideration for military service (MW grade)
+
+Q: What is the process for changing study programs?
+A: Students can change programs by:
+1. Meeting new program requirements
+2. Getting academic advisor approval
+3. Obtaining Education Affairs Committee approval
+4. Getting college council approval
+Previous courses may count if they match new program requirements
+
+Q: When can students graduate during the academic year?
+A: Students can graduate in:
+- January (after fall semester)
+- June (after spring semester)
+- September (after summer semester)
+
+Q: What happens if top graduates have equal CGPAs?
+A: Results are:
+- Rounded to four decimal places
+- Compared according to College Council controls
+- Evaluated using University Council standards
+
+Q: What are the key topics covered in Cloud Computing (02-24-00204)?
+A: The course covers:
+- Introduction to Cloud Computing
+- Cloud platforms and infrastructure
+- Parallel programming
+- Distributed storage systems
+- Virtualization
+- Cloud security
+- Cloud performance
+
+Q: What topics are covered in Data Mining and Analytics (02-24-00206)?
+A: The course includes:
+- Data exploration and visualization
+- Data preprocessing
+- Classification techniques
+- Mining frequent patterns
+- Clustering
+- Text mining
+- Current trends
+
+Q: What are the components of the Linear Algebra course (02-24-00101)?
+A: The course covers:
+- Systems of linear equations
+- Matrices
+- Determinants
+- Euclidean spaces
+- Linear combinations
+- Subspaces
+- Linear independence
+- Basis and dimension
+- Matrix rank
+- Inner products
+- Eigenvalues and eigenvectors
+
+Q: What are the specific competencies required for the Healthcare Analytics and Informatics Program?
+A: The program requires seven key competencies:
+1. Understanding basic health and medical science concepts
+2. Using data in various health fields
+3. Identifying health determinants (genetics, physiology, psychology, environment)
+4. Understanding clinical decision-making mechanisms
+5. Enabling information sharing between healthcare institutions
+6. Excellence in healthcare system management
+7. Using information for public health research
+
+Q: What are the main competencies of the Cybersecurity Analysis Program?
+A: The program focuses on:
+1. Analysis of local/international political issues
+2. Understanding social sciences related to political analysis
+3. Analyzing regional/international security challenges
+4. Using advanced methods for political data analysis
+5. Analyzing Arab political affairs
+6. Understanding international organizations' roles
+7. Predicting regional/international developments
+
+Q: What is the role of an academic advisor?
+A: Academic advisors:
+- Are appointed for each student
+- Help students understand study plans
+- Guide course selection
+- Monitor implementation of study plans
+- Approve study loads
+- Provide advisory (non-binding) opinions
+
+Q: What is the student mobility policy?
+A: Students can:
+- Register for courses at other institutions
+- Count external courses toward their program
+- Transfer up to 25% of graduation requirements
+- Have courses counted in CGPA with approval
+
+Q: What is the listening system?
+A: The college allows:
+- Students from same/other institutions to attend as listeners
+- Attendance according to college council rules
+- Certificates of attendance for listeners
+
+Q: What happens if a student fails a course multiple times?
+A: When a student repeats a course:
+- First 8 attempts: Only passing grade counts
+- Beyond 8 attempts: Both passing and failing grades count
+- Failures count once in CGPA
+- All attempts are recorded
+- Points from all attempts included in CGPA calculation
+
+Q: What are the conditions for continuous learning?
+A: The college offers:
+- Courses/packages for graduates
+- Maximum 12 credit hours in basic semester
+- Maximum 9 credit hours in summer
+- Certificates showing courses and grades
+
+Q: What is the visiting student policy?
+A: Visiting students:
+- Can be from outside university
+- Must get Education Affairs Committee approval
+- Limited to 12 credit hours in main semester
+- Limited to 9 credit hours in summer
+- Receive certificates for passed courses
+
+Q: How are academic programs designed?
+A: Programs are designed based on:
+- Labor market needs
+- National Skills Framework
+- International program standards
+- Industry requirements
+- Modern technological trends
+
+Q: What is the basis for selecting academic programs?
+A: Programs are selected based on:
+- Realistic market needs
+- Required professions in communications/information
+- Skills and competencies demand
+- National and regional labor market requirements
+- Global workforce considerations
+
+Q: How does the college ensure program quality?
+A: Through:
+- Competency-based learning methodology
+- Alignment with National Skills Framework
+- Integration with industry requirements
+- Innovative teaching methods
+- Student-centered approach
+- Practical industry linkage
+
+Q: What is the vision of the Faculty of Computers and Data Sciences?
+A: The college seeks to provide distinguished education and scientific research in the fields of computers and data sciences by offering modern academic programs in accordance with national and international standards for the quality of education using advanced learning patterns and methods to create highly competitive cadres of specialists in the fields of computers and data sciences.
+
+Q: What is the mission of the Faculty of Computers and Data Sciences?
+A: The mission is preparing specialized and distinguished cadres and qualifying competencies that compete academically and professionally in the fields of computers and data sciences by offering distinguished educational programs in accordance with national and international standards for the quality of education, which contributes to building a knowledge economy, solving the technical and information problems of society, and preparing graduates capable of enabling various sectors of the labor market to invest in modern technology and information technologies to serve society.
+
+Q: When was the Faculty of Computers and Data Sciences established?
+A: The Faculty of Computers and Data Sciences was established in the University Council session held on March 23, 2019.
+
+Q: What specialized programs does the faculty offer?
+A: The faculty offers the following specialized programs: 1) Computing and Data Sciences (General Program), 2) Business Analytics, 3) Intelligent Systems, 4) Media Analytics, 5) Healthcare Informatics and Data Analytics, and 6) Cybersecurity.
+
+Q: How many academic departments are there in the faculty?
+A: The College of Computers and Data Sciences consists of two academic departments: 1) Computing and Information Systems, and 2) Data Sciences and Analytics.
+
+Q: What is the credit hour system used in the faculty?
+A: The study in the Bachelor's Program is based on the credit hour system and the semester system. The academic year is divided into two main semesters (fall and spring), each lasting fifteen weeks. The College Council may decide to hold a summer semester with a study period of eight weeks, with doubled weekly study hours.
+
+Q: What is the definition of a credit hour in the faculty?
+A: A credit hour is a unit of measurement to determine the weight of each course in the main semester, and it is equivalent to: one theoretical hour per week, two hours of exercises or practical lessons per week, three hours of practical training per week, or four hours of field training per week.
+
+Q: What is the official language of study in the faculty?
+A: English is the official language of study in the college, although some courses may be taught in Arabic based on the approval of the college and university councils.
+
+Q: How many credit hours are required to obtain a Bachelor's degree?
+A: Obtaining a Bachelor's degree in Computer Science and Data Sciences requires passing at least 140 credit hours, including the requirements of the university, college, and program, in a period of no less than 7 basic semesters.
+
+Q: What are the university requirements for graduation?
+A: University requirements consist of 10 credit hours, including: A) Mandatory requirements (4 credit hours): Critical Thinking (2 credit hours), Innovation and Entrepreneurship (2 credit hours), Human Rights and Anti-Corruption course, Community Service and Environmental Development, and Military Education (the last three are graduation requirements but their hours are not counted within the credit hours required for graduation). B) Elective Requirements (6 credit hours): Three courses, each of 2 credit hours, from the list of elective courses offered by the university colleges.
+
+Q: What are the college requirements for graduation?
+A: College requirements consist of 60 credit hours, including: A) College Compulsory Courses (48 credit hours), and B) College Elective Courses (12 credit hours).
+
+Q: What are the program requirements for graduation?
+A: Program requirements consist of 70 credit hours, including: A) Program Compulsory Courses (58 credit hours, including 4 credit hours of field training), and B) Program Elective Courses (12 credit hours).
+
+Q: How is the grading system structured in the faculty?
+A: The maximum grade for each course is 100 points. The grading system uses letter grades from A to F, with corresponding points from 4.0 to 0. A student is considered to have failed if they obtain less than 30% of the final written exam grade. The letter grades are as follows: A (4 points, 90% and above), A- (3.666 points, 85% to less than 90%), B+ (3.333 points, 80% to less than 85%), B (3 points, 75% to less than 80%), B- (2.666 points, 70% to less than 75%), C+ (2.333 points, 65% to less than 70%), C (2 points, 60% to less than 65%), C- (1.666 points, 56% to less than 60%), D+ (1.333 points, 53% to less than 56%), D (1 point, 50% to less than 53%), F (0 points, less than 50% of the total grade).
+
+Q: What is the minimum GPA required for graduation?
+A: The overall cumulative grade point average (CGPA) upon graduation must not be less than 2.00.
+
+Q: What is the academic load for students?
+A: The minimum number of credit hours for fall and spring semesters is 12 credit hours. The maximum is 19 credit hours, which may be increased to 21 for students with a CGPA of at least 3.333 or for graduation cases. Students with a failure are limited to 12 credit hours. For the summer semester, the maximum is 9 credit hours.
+
+Q: How are students classified into study levels?
+A: Students are classified into four study levels based on passed credit hours: First level (0-28 credit hours), Second level (29-64 credit hours), Third level (65-98 credit hours), and Fourth level (99-140 credit hours).
+
+Q: What is the role of an academic advisor?
+A: The academic advisor familiarizes the student with their study plan, follows up on its implementation, and helps choose compulsory and elective courses. The advisor's opinion is advisory and non-binding, but course registration requires the advisor's approval on the student's study load.
+
+Q: When can students register for courses?
+A: Registration begins at least one week before the beginning of each semester. The college determines the courses it will offer at least one month before the semester starts. Late registration may be allowed during the second week with an accepted excuse.
+
+Q: What is the process for deleting or adding courses?
+A: Students can delete/add courses from the beginning of the second week until the end of the third week of the main semester (or end of first week for summer semester) after completing the required form and getting advisor approval. The deleted course won't appear in the academic record, provided the academic load remains within limits.
+
+Q: When can a student withdraw from a course?
+A: A student can withdraw from a course from the fourth week until the end of the twelfth week of the main semester (or during the sixth week of the summer semester) after completing the withdrawal form and getting advisor approval. A "W" grade is recorded, and the withdrawal must not affect the minimum academic load.
+
+Q: What are the attendance requirements?
+A: Students must attend at least 75% of the practical teaching hours to take the final exam. Warnings are issued after missing 15% and then 20% of hours. Students are deprived of taking the final exam if absence exceeds 25%, receiving a Forced Withdrawal (FW) grade, and must repeat the course.
+
+Q: What happens if a student misses the final exam?
+A: If a student misses the final exam with an accepted excuse, they get an Incomplete (I) grade if they've obtained at least 60% of semester work grades and aren't denied exam entry. They can take the exam in the first week of the following semester. Without an accepted excuse, they get an Abs grade and must repeat the course.
+
+Q: When does a student need to repeat a course?
+A: A student must repeat a course if they receive an F, (F), Abs, or FW grade for mandatory courses. For optional courses, they can study an alternative course. Students with an unsatisfactory U level in graduation requirements must also repeat the course. Struggling students may repeat courses to improve their CGPA.
+
+Q: What is academic probation?
+A: A student is under academic probation if they obtain a cumulative GPA less than 1.666 at the end of the second semester or less than 2.000 in any subsequent semester. Students on probation are limited to 12 credit hours per semester. Probation is lifted if the student achieves a CGPA of 2.000 or more. Students are dismissed after three consecutive or four separate semesters with a CGPA below 2.000.
+
+Q: Can a student suspend their enrollment?
+A: Yes, students can suspend registration for up to four separate or connected basic semesters with approval. Not registering for any course counts as suspension. Military service withdrawal doesn't count toward the four opportunities.
+
+Q: When are students eligible for honors?
+A: Honors are awarded to students who complete graduation requirements in 9 or fewer basic semesters, maintain a semester GPA of at least 3.333 in all semesters, achieve an overall CGPA of at least 3.666, and have no F, (F), FW, or U grades or disciplinary penalties.
+
+Q: Can a student change their study program?
+A: Yes, students can change their study program after fulfilling the conditions for joining the new program, with advisor recommendation and approvals from the Education and Student Affairs Committee and college council. Previously passed courses that meet new program requirements may be counted.
+
+Q: What is the student mobility system?
+A: Students can register for courses from outside the college/university, including foreign universities, to be counted in their program (up to 25% of graduation requirements) after content equivalence and approval. The faculty also accepts visiting students who can take limited courses without seeking a degree.
+
+Q: What is the code system used for course numbering?
+A: Each course has a nine-digit code number consisting of five parts: University Code (2 digits), Faculty Code (2 digits), Program Code (1-2 digits), Academic Level (1 digit), and Course Order Within Level (2 digits). For example, course 02-24-05401-04-01 indicates Alexandria University (02), Faculty code (24), fifth program (5), fourth-level course (4), and first course in order (01).
+
+Q: What is the Linear Algebra course about?
+A: Linear Algebra (02-24-00101) is a 3-credit course covering systems of linear equations, matrices, determinants, Euclidean spaces, linear combinations and span, subspaces, linear independence, basis and dimension, rank of a matrix, inner products, eigenvalues and eigenvectors. It has no prerequisites.
+
+Q: What is the Calculus course about?
+A: Calculus (02-24-00102) is a 3-credit course covering functions and models, limits and derivatives, differentiation rules, applications of differentiation, integrals and applications of integration, techniques of integration, differential equations, and partial differential equations. It has no prerequisites.
+
+Q: What is the Introduction to Computer Systems course about?
+A: Introduction to Computer Systems (02-24-00103) is a 3-credit course covering introduction to computer systems, representation and manipulation of information, machine level representation of programs, introduction to computer organization, memory hierarchy, system I/O, and introduction to computer networks. It has no prerequisites.
+
+Q: What is the Introduction to Data Sciences course about?
+A: Introduction to Data Sciences (02-24-00104) is a 3-credit course covering introduction to data science, data science ecosystem, data representation and manipulation, tools for data scientists, data analytics tracks, and case studies using R. It has no prerequisites.
+
+Q: What is the Programming I course about?
+A: Programming I (02-24-00105) is a 3-credit course covering introduction to programming, basic programming constructs, branching and iteration, decomposition, abstractions and functions, recursion, structure types, mutability, high order functions, and testing and debugging. It has no prerequisites.
+
+Q: What happens if a student obtains a cumulative GPA less than 2.00 in multiple semesters?
+A: If a student obtains a cumulative GPA of less than 2.00 after three consecutive semesters or four separate semesters, they will be dismissed from the college.
+
+Q: When do students graduate in an academic year?
+A: The college allows students to graduate in one academic year in: January semester (after the fall semester), June semester (after the spring semester), or September semester (after the summer semester).
+
+Q: What is the policy on course prerequisites?
+A: A student is not allowed to register in any course that requires a pre-requisite unless they pass that pre-requisite. The college council may set necessary controls for this requirement.
+
+Q: How is the overall cumulative grade point average (CGPA) calculated?
+A: The overall CGPA is calculated using the equation: Overall CGPA = (Σ(Points of each course × Credit Hours of each course)) / Σ(Total Credit Hours for all courses)). In calculating both the semester and overall cumulative average, the result is rounded to four decimal places.
+
+Q: What is the continuous learning system at the faculty?
+A: The College Council may offer some courses or packages of courses to graduates from the same college or other colleges/universities. The maximum registration is 12 credit hours in the basic semester and 9 in the summer semester. Students receive certificates for courses passed, indicating the grades obtained.
+
+Q: What happens if a student fails a course repeatedly?
+A: If a student fails a course repeatedly, the failure will be counted once in the overall cumulative average, but the number of exam attempts will be recorded in their academic record. The points obtained in all attempts will be included in calculating the overall CGPA.
+
+Q: What are the different symbols used in the grading system that don't count points?
+A: Symbols that don't count points include: W (Withdrawn from course), FW (Forced withdrawal from course), MW (Withdrawn for military service), I (Course incomplete), IP (Extended grade for a two-semester course), S (Satisfactory), U (Unsatisfactory), and AU (Audit).
+
+Q: How can a student cancel their registration and then reapply?
+A: A student may cancel their registration upon request and may submit a request for re-registration within a maximum of four basic semesters, explaining reasons for both cancellation and re-registration. With approval from the College and University Councils, they are treated as a continuing student based on their previous status. They cannot suspend registration after that.
+
+Q: What is the methodological approach used by the College of Computer Science and Data Science?
+A: The College adopts the competency-based learning methodology. The programs include competencies from the National Skills Framework in communications and information, approved by the Ministry of Communications and Information Technology, plus reference competencies from international programs in similar specializations, selected based on labor market needs at national, regional, and global levels.
+
+Q: How many compulsory courses must every student in the college study as part of the college requirements?
+A: Every student must study 16 compulsory courses, totaling 48 credit hours, as part of the college requirements.
+
+Q: How many elective courses must students take as part of the college requirements?
+A: Each student must study 4 elective courses, totaling 12 credit hours, from the list of elective courses or from the compulsory courses in other college programs.
+
+Q: What is the purpose of the Data Mining and Analytics course?
+A: The Data Mining and Analytics course (02-24-00206) introduces students to data mining concepts, data exploration and visualization, data preprocessing, classification techniques, mining frequent patterns and associations, clustering techniques, advanced topics like text mining, and current trends in data mining. The prerequisite is Probability and Statistics II (02-24-00201).
+
+Q: What is the Machine Learning course about?
+A: Machine Learning (02-24-00205) is a 3-credit course covering feature representation, similarity, dimensionality reduction, supervised learning, regression, unsupervised learning, evaluation, fundamentals of neural networks (feedforward and backpropagation), reinforcement learning, and applications. The prerequisite is Introduction to Artificial Intelligence (02-24-00109).
+
+Q: What is the Cloud Computing course about?
+A: Cloud Computing (02-24-00204) is a 3-credit course covering introduction to cloud computing, cloud computing platforms and infrastructure, parallel programming in the cloud, distributed storage systems, virtualization, cloud security, and cloud performance. The prerequisite is Data Structures and Algorithms (02-24-00108).
+
+Q: What is the listening system at the faculty?
+A: The college council may accept students from the same college or other colleges/universities as listeners for some courses according to rules determined by the college council. The college grants a certificate of attendance as a listener to these students.
+
+Q: What is the process if a student wants to complete an incomplete course?
+A: If a student has an Incomplete (I) grade, they can take the final exam during the first week of the following semester or as determined by the College Council. Their total grade will be the final exam grade plus previous semester grades. If they fail to complete the course, they receive an Abs grade and must retake it. Students are limited to three semesters with incomplete course applications during their study period.
+
+Q: What is the Probability and Statistics I course about?
+A: Probability and Statistics I (02-24-00106) is a 3-credit course covering sets, techniques of counting, probability spaces, independence and dependence, conditional probabilities, random variables, expectation, variance, moments, moment generating functions, independence of random variables, conditional expectation, and discrete and continuous distributions, joint and marginal distributions. It has no prerequisites.
+
+Q: What is the total distribution of credit hours required for graduation?
+A: The total 140 credit hours required for graduation are distributed as follows: University Requirements (10 credits: 4 mandatory, 6 elective), College Requirements (60 credits: 48 mandatory, 12 elective), and Program Requirements (70 credits: 58 mandatory including 4 credits of field training, 12 elective).
+
+Q: What is the Discrete Structures course about?
+A: The Discrete Structures course (02-24-00107) is a 3-credit course covering sequences and summations, growth of functions, logic and predicates, proof techniques, recursive relations, advanced counting techniques, functions and relations, graph and tree structures, and introduction to number theory (groups, rings, and fields). It has no prerequisites.
+
+Q: What is the Data Structures and Algorithms course about?
+A: Data Structures and Algorithms (02-24-00108) is a 3-credit course covering arrays, linear lists, queues, stacks, tree structures and traversals, dictionaries and search trees, heaps, tries, sorting and searching, hashing, and basic graph algorithms (traversals, minimum spanning trees, shortest paths). The prerequisite is Programming I (02-24-00105).
+
+Q: What is the Introduction to Artificial Intelligence course about?
+A: Introduction to Artificial Intelligence (02-24-00109) is a 3-credit course covering reasoning, intelligent agents, knowledge representation techniques, problem solving by searching, constraint satisfaction problems, logic programming, uncertain knowledge and probabilistic reasoning, planning, and applications. The prerequisite is Introduction to Computer Systems (02-24-00103).
+
+Q: What is the Programming II course about?
+A: Programming II (02-24-00110) is a 3-credit course covering object-oriented programming concepts, UML and requirement analysis, object-oriented design, encapsulation, interface and implementation separation, classes and objects, inheritance, polymorphism, message passing, operator overloading, genericity, threading, APIs, and software design patterns. The prerequisite is Programming I (02-24-00105).
+
+Q: What is the Probability and Statistics II course about?
+A: Probability and Statistics II (02-24-00201) is a 3-credit course covering normal distribution, law of large numbers, central limit theorem, distributions derived from normal distribution, statistical estimation, confidence intervals, hypothesis testing, fitting straight lines, analysis of variance, stochastic models, and Poisson processes. The prerequisite is Probability and Statistics I (02-24-00106).
+
+Q: What is the Introduction to Databases course about?
+A: Introduction to Databases (02-24-00202) is a 3-credit course covering information management concepts, database systems concepts, data modeling, relational data model and algebra, logical database design, normalization, query languages, query optimization, physical database design, B trees and indices, transaction processing, concurrency control, recovery, and recent trends in database systems. The prerequisite is Data Structures and Algorithms (02-24-00108).
+
+Q: What is the Numerical Computations course about?
+A: Numerical Computations (02-24-00203) is a 3-credit course covering matrix manipulation, simultaneous linear equations and matrix inversion, vector space and basis, eigenvalues and eigenvectors, approximation of roots of equations, error analysis and numerical instability, numerical differentiation and integration, interpolation and extrapolation, least-square approximation, and differential equations. The prerequisite is Linear Algebra (02-24-00101).
+
+Q: When was the Faculty of Computers and Data Sciences established at Alexandria University?
+A: The Faculty of Computers and Data Sciences at Alexandria University was established in the University Council session held on March 23, 2019.
+
+Q: What is the Faculty of Computers and Data Sciences?
+A: The Faculty of Computers and Data Sciences at Alexandria University was established in 2019 to provide distinguished education and scientific research in computing and data science fields. The faculty offers modern academic programs that align with technological progress and serve the labor market while contributing to building a digital society.
+
+Q: How long is the undergraduate program?
+A: The undergraduate study period is four academic years divided into eight semesters, each lasting fifteen weeks, following the credit hour system.
+
+Q: What language is used for instruction?
+A: English is the official language of study in the college. However, some courses may be taught in Arabic based on approval from the college and university councils.
+
+Q: What degree do graduates receive?
+A: Graduates receive a Bachelor's degree in Computer Science and Data Science in one of the available programs.
+
+Q: What programs does the faculty offer?
+A: The faculty offers 6 programs:
+1. Computing and Data Sciences (General Program)
+2. Business Analytics 
+3. Intelligent Systems
+4. Media Analytics
+5. Healthcare Informatics and Data Analytics
+6. Cybersecurity
+
+Q: How many credit hours are required to graduate?
+A: Students must complete 140 credit hours minimum, including university, college, and program requirements, in no less than 7 basic semesters with an overall cumulative GPA of at least 2.00.
+
+Q: How are the 140 credit hours distributed?
+A: The credit hours are distributed as follows:
+- University requirements: 10 credit hours (4 mandatory + 6 elective)
+- College requirements: 60 credit hours (48 mandatory + 12 elective)
+- Program requirements: 70 credit hours (58 mandatory including 4 field training + 12 elective)
+
+Q: What are the mandatory university requirements?
+A: Mandatory university requirements (4 credit hours) include:
+1. Critical Thinking course (2 credit hours)
+2. Innovation and Entrepreneurship course (2 credit hours)
+3. Human Rights and Anti-Corruption course (graduation requirement, hours not counted)
+4. Community Service and Environmental Development (graduation requirement, hours not counted)
+5. Military Education (graduation requirement, hours not counted)
+
+Q: What is a credit hour?
+A: A credit hour is a unit of measurement for course weight in the main semester, equivalent to:
+- One theoretical hour per week
+- Two hours of exercises or practical lessons per week
+- Three hours of practical training per week
+- Four hours of field training per week
+
+Q: What is the grading scale?
+A: The grading scale is:
+- A: 4.0 points (90% and above)
+- A-: 3.666 points (85% to less than 90%)
+- B+: 3.333 points (80% to less than 85%)
+- B: 3.0 points (75% to less than 80%)
+- B-: 2.666 points (70% to less than 75%)
+- C+: 2.333 points (65% to less than 70%)
+- C: 2.0 points (60% to less than 65%)
+- C-: 1.666 points (56% to less than 60%)
+- D+: 1.333 points (53% to less than 56%)
+- D: 1.0 points (50% to less than 53%)
+- F: 0 points (Less than 50% total or less than 30% written exam)
+
+
+
+Q: What is the minimum and maximum course load per semester?
+A: 
+- Minimum: 12 credit hours (except graduation cases)
+- Maximum: 19 credit hours (can increase to 21 for students with CGPA ≥ 3.333 or graduation cases)
+- Students with failures: Maximum 12 credit hours
+- Summer semester: Maximum 9 credit hours
+
+Q: When can I register for courses?
+A: Course registration begins at least one week before each semester starts. Late registration is allowed during the second week with an acceptable excuse approved by the Education and Student Affairs Committee.
+
+Q: What is the add/drop period?
+A: Students can add/drop courses from the beginning of the second week until the end of the third week of the main semester (or end of first week for summer semester) without the course appearing on their academic record.
+
+
+
+Q: How are study levels classified?
+A: Students are classified into four levels based on completed credit hours:
+- First level: 0 to 28 credit hours
+- Second level: 29 to 64 credit hours  
+- Third level: 65 to 98 credit hours
+- Fourth level: 99 to 140 credit hours
+
+Q: Can I take a course without completing its prerequisite?
+A: No, you cannot register for any course that requires a prerequisite unless you have passed that prerequisite course.
+
+
+
+Q: What is the attendance requirement?
+A: Students must attend at least 75% of practical teaching hours to be eligible for the final exam. Students receive warnings after missing 15% and 20% of hours, and are barred from the final exam if absence exceeds 25%.
+
+Q: When can I withdraw from a course?
+A: You can withdraw from courses from the fourth week until the end of the twelfth week of the main semester (or during the sixth week of summer semester). A "W" grade will be recorded, and withdrawal requests after these dates require committee approval.
+
+
+
+Q: What constitutes academic probation?
+A: Students are placed on academic probation if they achieve:
+- CGPA less than 1.666 at the end of the second semester of enrollment
+- CGPA less than 2.000 in any semester thereafter
+
+Q: When am I dismissed from the college?
+A: Students are dismissed if they maintain a CGPA below 2.000 for three consecutive semesters or four separate semesters.
+
+
+
+Q: When must I repeat a course?
+A: You must repeat a course if you receive F, (F), Abs, or FW grades in mandatory courses. For elective courses, you can choose to study an alternative course instead.
+
+Q: Can I retake a course to improve my grade?
+A: Yes, academically struggling students may retake courses to improve their overall CGPA. Students on academic probation can retake courses, and the highest grade obtained will be calculated.
+
+
+
+Q: When can I graduate?
+A: The college allows graduation three times per year:
+- January (after fall semester)
+- June (after spring semester)
+- September (after summer semester)
+
+Q: What are the requirements for graduation with honors?
+A: To graduate with honors, you must:
+- Complete graduation requirements in no more than 9 basic semesters
+- Maintain semester GPA ≥ 3.333 in all semesters
+- Achieve overall CGPA ≥ 3.666
+- Never receive F, (F), FW, or U grades
+- Have no disciplinary penalties during studies
+
+
+
+Q: Can I suspend my enrollment?
+A: Yes, you may request to suspend registration for up to four separate or connected basic semesters for reasons accepted by the Education and Student Affairs Committee and approved by the College Council.
+
+Q: Can I change my study program?
+A: Yes, you can change programs within the college after meeting the new program's requirements and obtaining approvals from your academic advisor, the Education and Student Affairs Committee, and the College Council.
+
+Q: What is the visiting student system?
+A: Visiting students from other universities can study some courses at the college (maximum 12 credit hours in main semester, 9 in summer) and receive certificates of completion without obtaining a degree.
+
+
+
+Q: How are courses coded?
+A: Each course has a 9-digit code with five parts: University Code (02) - Faculty Code (24) - Program Code - Academic Level - Course Order Within Level.
+
+Q: What are some core mandatory college courses?
+A: All students must take 16 mandatory college courses (48 credit hours) including:
+- Linear Algebra, Calculus, Introduction to Computer Systems
+- Introduction to Data Sciences, Programming I & II
+- Probability and Statistics I & II, Discrete Structures
+- Data Structures and Algorithms, Introduction to AI
+- Introduction to Databases, Numerical Computations
+- Cloud Computing, Machine Learning, Data Mining and Analytics
+
+Q: What happens if I fail the final exam even with good semester grades?
+A: If you score less than 30% on the final written exam, you automatically fail the course (F grade) regardless of your total course grade.
+
+Q: What is an incomplete grade?
+A: An incomplete (I) grade is given when you miss the final exam with an acceptable excuse, have at least 60% of semester work grades, and haven't been barred due to attendance. You get one chance to take the exam in the following semester.
+
+Q: Can I take courses from other universities?
+A: Yes, through the student mobility system, you can register for courses from other colleges or universities. These can count toward your program (up to 25% of required graduation hours) after content evaluation and college council approval.
+
+
+
+Q: What is the exact code system for courses?
+A: Each course code has 9 digits in 5 parts: University Code (02) - Faculty Code (24) - Program Code (1-6) - Academic Level (1-4) - Course Order (01-99). For example, "02-24-05401-04-01" represents Alexandria University, Faculty of Computers and Data Sciences, Healthcare Informatics program, 4th level, 1st course.
+
+Q: What are the specific program codes?
+A: Program codes are:
+- Code 1: Computing and Data Sciences (General)
+- Code 2: Business Analytics
+- Code 3: Intelligent Systems
+- Code 4: Media Analytics
+- Code 5: Healthcare Informatics and Data Analytics
+- Code 6: Cybersecurity
+
+Q: What are the admission requirements for international students?
+A: International students from all countries are accepted after approval from the General Administration of Incoming Students and competent authorities in their home country. They must also pass admission tests as determined by the College Council.
+
+Q: How does the semester system work?
+A: The academic year is divided into two main semesters (fall and spring), each lasting 15 weeks. The College Council may offer a summer semester lasting 8 weeks, where weekly study hours for courses are doubled.
+
+
+
+Q: What exactly constitutes the final written exam grade range?
+A: The final written exam grade ranges from 50 to 70 points out of 100 total course points. The oral exam grade, if included, cannot exceed 10 points.
+
+Q: What is the automatic failure rule for written exams?
+A: You automatically fail a course with grade (F) if you score less than 30% on the final written exam, regardless of your total course grade from semester work.
+
+Q: How is my semester GPA calculated exactly?
+A: Semester GPA = (Sum of: Points for each course × Credit Hours for each course) ÷ (Sum of: Credit Hours for all courses). The result is rounded to four decimal places.
+
+Q: How is my cumulative GPA calculated?
+A: Overall CGPA = (Sum of: Points of each course × Credit Hours of each course) ÷ (Sum of: Total Credit Hours for all courses). This includes all semesters and is rounded to four decimal places.
+
+Q: What symbols appear on transcripts that don't affect GPA?
+A: Non-GPA symbols include:
+- W: Withdrawn from course
+- FW: Forced withdrawal from course  
+- MW: Withdrawn for military service
+- I: Course incomplete
+- IP: Extended grade for two-semester course
+- S: Satisfactory (for Human Rights and Community Service courses)
+- U: Unsatisfactory (for Human Rights and Community Service courses)
+- AU: Audit
+
+Q: Can students with academic failures register for full course loads?
+A: No, students with failures are restricted to a maximum of 12 credit hours in fall and spring semesters.
+
+Q: What happens if I exceed the absence limit?
+A: If you miss more than 25% of practical teaching hours, you receive a Forced Withdrawal (FW) grade and must repeat the course. You cannot take the final exam.
+
+Q: What are the specific warning thresholds for attendance?
+A: You receive:
+- First warning: After missing 15% of practical teaching hours
+- Second warning: After missing 20% of practical teaching hours  
+- Exam prohibition: After missing 25% of practical teaching hours
+
+Q: How many times can I apply for incomplete grades?
+A: You cannot submit incomplete course applications for more than three semesters during your entire study period.
+
+Q: What happens if I don't complete an incomplete course?
+A: If you fail to complete a course with an Incomplete (I) grade, you receive an "Abs" grade and must re-study the course.
+
+Q: How many times can I repeat a course for grade improvement?
+A: You can repeat a course multiple times, but only the first 8 attempts count toward your CGPA calculation. Beyond that, both passing and failing grades are included in CGPA calculations.
+
+Q: What is the specific GPA threshold for academic probation?
+A: You're placed on academic probation if your CGPA falls below:
+- 1.666 at the end of your second semester of enrollment, OR
+- 2.000 in any semester after the second semester
+
+Q: How is academic probation lifted?
+A: Academic probation is lifted when you achieve a cumulative GPA of 2.000 or higher in the following semester.
+
+Q: What are the exact dismissal criteria?
+A: You are dismissed from the college if you maintain a CGPA below 2.000 for:
+- Three consecutive semesters, OR
+- Four separate (non-consecutive) semesters
+
+Q: How many semesters can I suspend my enrollment?
+A: You can suspend registration for a maximum of four separate or connected basic semesters with acceptable reasons approved by the Education and Student Affairs Committee and College Council.
+
+Q: What happens if I don't register for any courses in a semester?
+A: If you don't register for any courses, you're considered to have withdrawn from that semester, and it counts as one of your four allowed suspension opportunities.
+
+Q: Is military service withdrawal counted against my suspension limit?
+A: No, Military Withdrawal (MW) for military service is not counted among your four allowed suspension opportunities.
+
+Q: How long do I have to re-register after canceling my registration?
+A: You can submit a request for re-registration within a maximum of four basic semesters after canceling, with explanations for both the cancellation and re-registration reasons.
+
+Q: When during the year can I graduate?
+A: You can graduate three times per year:
+- January: After completing fall semester requirements
+- June: After completing spring semester requirements  
+- September: After completing summer semester requirements
+
+Q: What is the maximum time limit for graduation with honors?
+A: To be eligible for honors, you must complete all graduation requirements within 9 basic semesters (4.5 academic years).
+
+Q: Can I change programs after starting my studies?
+A: Yes, you can change your study program after spending time in the college, provided you:
+- Meet the new program's admission requirements
+- Get approval from your academic advisor
+- Obtain approval from the Education and Student Affairs Committee
+- Get final approval from the College Council
+- Previously passed courses may be counted if they meet new program requirements
+
+Q: What is the audit system?
+A: The College Council may accept students as auditors (listeners) for some courses. These students attend classes but don't take exams for grades. They receive a certificate of attendance as an auditor.
+
+Q: What are the credit limits for visiting students?
+A: Visiting students (from other universities) can register for:
+- Maximum 12 credit hours in main semesters (fall/spring)
+- Maximum 9 credit hours in summer semester
+They receive certificates showing courses studied and grades earned.
+
+Q: What is the continuous learning program?
+A: The college can offer courses or course packages to graduates from this or other colleges/universities. Students can register for up to 12 credit hours (main semester) or 9 credit hours (summer) and receive completion certificates with grades.
+
+
+Q: What degree does the Faculty of Computers and Data Sciences offer?
+A: The faculty offers a Bachelor's degree in Computer Science and Data Science. Students can choose from one general program (Computing and Data Sciences) and five specialized programs: Business Analytics, Intelligent Systems, Media Analytics, Healthcare Informatics and Data Analytics, and Cybersecurity.
+
+Q: How many academic departments does the college have?
+A: The College of Computers and Data Sciences consists of two academic departments: Computing and Information Systems, and Data Sciences and Analytics.
+
+Q: What are the admission requirements for the college?
+A: Alexandria University follows the admission system of Egyptian public universities. International students are accepted after approval from the General Administration of Incoming Students and competent authorities in their country, and must pass admission tests as determined by the College Council.
+
+Q: How does the course coding system work?
+A: Each course has a 9-digit code with five parts: University Code (02), Faculty Code (24), Program Code, Academic Level, and Course Order Within Level. For example, 02-24-05401-04-01 represents a course in program 5, level 4, first course in that level.
+
+
+Q: What study system does the college use?
+A: The college uses a credit hour system with a semester system. The academic year is divided into two main semesters (fall and spring), each lasting fifteen weeks. A summer semester of eight weeks may also be offered.
+
+Q: What is a credit hour equivalent to?
+A: One credit hour equals: one theoretical hour per week, OR two hours of exercises/practical lessons per week, OR three hours of practical training per week, OR four hours of field training per week.
+
+Q: What is the language of instruction?
+A: English is the official language of study in the college, though some courses may be taught in Arabic with approval from college and university councils.
+
+
+
+Q: How many credit hours are required for graduation?
+A: Students must complete at least 140 credit hours, including university, college, and program requirements, in no less than 7 basic semesters, with a minimum overall cumulative GPA of 2.00.
+
+Q: What are the university requirements?
+A: University requirements total 10 credit hours: 4 mandatory credit hours (Critical Thinking and Innovation & Entrepreneurship courses, 2 credits each) plus 6 elective credit hours (three 2-credit courses from other university colleges). Additional graduation requirements include Human Rights & Anti-Corruption, Community Service & Environmental Development, and Military Education (hours not counted toward the 140).
+
+Q: What are the college requirements?
+A: College requirements total 60 credit hours: 48 credit hours of mandatory college courses and 12 credit hours of elective college courses.
+
+Q: What are the program requirements?
+A: Program requirements total 70 credit hours: 58 credit hours of mandatory program courses (including 4 credit hours of field training) and 12 credit hours of elective program courses.
+
+
+
+Q: How is the grading system structured?
+A: Each course is graded out of 100 points with letter grades: A (90%+, 4 points), A- (85-89%, 3.666 points), B+ (80-84%, 3.333 points), B (75-79%, 3 points), B- (70-74%, 2.666 points), C+ (65-69%, 2.333 points), C (60-64%, 2 points), C- (56-59%, 1.666 points), D+ (53-55%, 1.333 points), D (50-52%, 1 point), and F (below 50%, 0 points).
+
+Q: What happens if I get less than 30% on the final written exam?
+A: You automatically fail the course with an (F) grade, regardless of your total points in the course. This is called failing by regulation.
+
+Q: How is GPA calculated?
+A: Semester GPA = (Sum of Points × Credit Hours for each course) / (Total Credit Hours). Overall CGPA uses the same formula across all semesters. Results are rounded to four decimal places.
+
+
+
+Q: What is the minimum and maximum credit load per semester?
+A: Minimum: 12 credit hours (except for graduation cases). Maximum: 19 credit hours, or 21 credit hours for students with CGPA ≥ 3.333 or graduation cases. Students with failures are limited to 12 credit hours. Summer semester maximum is 9 credit hours.
+
+Q: How are students classified by level?
+A: First level: 0-28 credit hours, Second level: 29-64 credit hours, Third level: 65-98 credit hours, Fourth level: 99-140 credit hours.
+
+
+
+Q: When can I add or drop courses?
+A: You can add/drop courses from the beginning of the second week until the end of the third week of the main semester (or end of first week in summer) without the course appearing on your record, provided it doesn't affect your minimum academic load.
+
+Q: When can I withdraw from a course?
+A: You can withdraw from the fourth week until the end of the twelfth week of the main semester (or during the sixth week of summer). You'll receive a "W" grade, and it won't count toward your credit hours but will appear on your record.
+
+Q: What are the attendance requirements?
+A: You must attend at least 75% of practical teaching hours to take the final exam. You'll receive warnings at 15% and 20% absence. If you exceed 25% absence, you'll be denied the final exam and receive a "Forced Withdrawal (FW)" grade.
+
+
+
+Q: When am I placed on academic probation?
+A: You're placed on academic probation if you have a cumulative GPA below 1.666 at the end of your second semester, or below 2.000 in any semester thereafter. You'll be limited to 12 credit hours and followed by an academic advisor.
+
+Q: When can I be dismissed from the college?
+A: You can be dismissed if you maintain a cumulative GPA below 2.000 for three consecutive semesters or four separate semesters.
+
+Q: Can I repeat courses?
+A: Yes, you must repeat mandatory courses if you receive F, (F), Abs, or FW grades. For elective courses, you can choose an alternative. You can also repeat courses to improve your CGPA. Only the first 8 attempts count toward your CGPA calculation.
+
+
+
+Q: Can I suspend my enrollment?
+A: Yes, you can request to suspend registration for up to four separate or connected basic semesters for reasons accepted by the Education and Student Affairs Committee and approved by the College Council.
+
+Q: What happens if I miss a final exam?
+A: If you have a compelling excuse accepted within two days and have at least 60% in semester work, you may receive an "Incomplete (I)" grade and take the exam in the first week of the following semester. Without an acceptable excuse, you receive an "Abs" grade and must retake the course.
+
+
+
+Q: When can I graduate?
+A: You can graduate in January (after fall semester), June (after spring semester), or September (after summer semester).
+
+Q: What are the requirements for graduation with honors?
+A: To graduate with honors, you must: complete requirements in no more than 9 basic semesters, maintain semester GPA ≥ 3.333 in all semesters, achieve overall CGPA ≥ 3.666, never receive F, (F), FW, or U grades, and have no disciplinary penalties during your studies.
